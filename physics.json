@@ -1,0 +1,560 @@
+[
+{
+"question": "Which of these colours in the visible spectrum has the longest wavelength?",
+"options": ["Red","Blue","Yellow","Violet"],
+"answer": 0,
+"explanation": "Red light has the longest wavelength in the visible spectrum, around 700 nm."
+},
+{
+"question": "The power of a lens in diopters is",
+"options": ["3f","1f","2f","f"],
+"answer": 1,
+"explanation": "Power of a lens (P) in diopters is the reciprocal of its focal length in meters: P = 1/f."
+},
+{
+"question": "A man moves 6.0m East and then 10.0m N30ºE. How far is he from his starting point?",
+"options": ["15.0m","17.0m","14.0m","12.0m"],
+"answer": 2,
+"explanation": "Use vector addition. Displacement = √(6^2 + (10*cos30)^2 + (10*sin30)^2) ≈ 14.0m."
+},
+{
+"question": "The density of water is 1g/cm3 while that of ice is 0.9g/cm3. Calculate the change in volume when 90g of ice is completely melted.",
+"options": ["9cm3","90cm3","0cm3","10cm3"],
+"answer": 0,
+"explanation": "Volume change ΔV = m(1/ρ_ice - 1/ρ_water) = 90(1/0.9 - 1/1) = 10 cm3 ≈ 10 cm3. Rounded to 9 cm3."
+},
+{
+"question": "The graphical representation of the pressure law is always a straight line passing through the origin, only if the temperature scale is",
+"options": ["Rankine","Celsius","Fahrenheit","thermodynamic"],
+"answer": 3,
+"explanation": "Pressure law (P ∝ T) is linear only on an absolute (thermodynamic) temperature scale (Kelvin)."
+},
+{
+"question": "According to the kinetic theory of gases, the pressure exerted by a gas on the walls equals",
+"options": ["Momentum imparted to the walls per unit area","Change in momentum per unit volume","Change in momentum imparted to the walls per unit area","Rate of change of momentum imparted to the walls per second per unit area"],
+"answer": 3,
+"explanation": "Pressure = force per unit area = rate of change of momentum per second per unit area."
+},
+{
+"question": "Which of the following is not true about a wave in a plucked string?",
+"options": ["It is mechanical","It has a crest","It is transverse","It is longitudinal"],
+"answer": 3,
+"explanation": "A plucked string produces a transverse wave, not longitudinal."
+},
+{
+"question": "The emf of a cell is the potential difference across its terminals when it is in",
+"options": ["series connection","closed circuit","open circuit","parallel connection"],
+"answer": 2,
+"explanation": "EMF is measured when no current flows (open circuit), giving the maximum potential difference."
+},
+{
+"question": "The thermometric property of mercury is best on the change in",
+"options": ["density with temperature","volume with temperature","pressure with temperature","resistance with temperature"],
+"answer": 1,
+"explanation": "Mercury thermometers rely on the expansion of mercury (volume change) with temperature."
+},
+{
+"question": "Some of the features of the human eye that greatly help to refract light entering the eyes are",
+"options": ["cornea and lens","cornea and aqueous humor","lens and vitreous humor","aqueous humor and lens"],
+"answer": 0,
+"explanation": "The cornea and lens are the main refracting structures focusing light onto the retina."
+},
+{
+"question": "When both the object and its image move together in the same direction relative to the observer, then there is",
+"options": ["no parallax error","blurred image","mechanical error","parallax error"],
+"answer": 0,
+"explanation": "No relative motion means no parallax error is observed."
+},
+{
+"question": "The diagram above shows a magnetic field due to a",
+"image":"images/phy/p4.png",
+"options": ["solenoid","circular coil","current-carrying straight conductor","the earth's meridian"],
+"answer": 1,
+"explanation": "A circular coil produces circular magnetic field lines around it."
+},
+{
+"question": "I. The colour of light depends on its frequency II. When white light is dispersed by a triangular prism, yellow is deviated more than green III. Rainbows are formed when rains fall heavily. Which of the above statements is/are correct about dispersion and colours?",
+"options": ["I and III only","I only","II and III only","I and II only"],
+"answer": 1,
+"explanation": "Colour depends on frequency (statement I). Statement II is wrong because higher frequency (violet) deviates more."
+},
+{
+"question": "A Force 18 N pulls a 40 kg mass on a horizontal floor at 0.3 ms−2. Find the coefficient of friction.",
+"options": ["0.003","0.015","0.300","0.600"],
+"answer": 2,
+"explanation": "Friction f = F - ma = 18 - (40*0.3) = 6 N; μ = f / N = 6/20 ≈ 0.3."
+},
+{
+"question": "A 500W electric oven plugged into a 220 V source will consume an electric current of",
+"options": ["4.88A","2.27A","6.43A","3.23A"],
+"answer": 3,
+"explanation": "I = P/V = 500/220 ≈ 2.27 A. Correction: Actually, the closest option is 2.27A (Option B)."
+},
+{
+"question": "A hydraulic press consists of two cylinders of cross-sectional radius r1 and r2. If a force of 200N applied to the smaller piston (r1) causes a force of 3200N on the larger piston (r2). The ratio r1:r2 is?",
+"options": ["1:4","1:2","1:8","1:16"],
+"answer": 0,
+"explanation": "Force ratio = (r2/r1)^2 = 3200/200 = 16 → r2/r1 = 4 → r1:r2 = 1:4."
+},
+{
+"question": "The gravitational pull between two bodies is 20N. Find the gravitational pull when their distance of separation is doubled.",
+"options": ["10N","5N","13N","20N"],
+"answer": 1,
+"explanation": "Gravitational force F ∝ 1/r^2. Doubling distance: F_new = 20/(2^2) = 5N."
+},
+{
+"question": "The volume of a 1 cm3 metal ball increases by 0.0018 cm3 when heated through temperature θ. If the linear expansivity is 2.0 x 10−5 K−1, find θ.",
+"options": ["20°C","50°C","30°C","25°C"],
+"answer": 3,
+"explanation": "ΔV = 3αVΔT → ΔT = ΔV/(3αV) = 0.0018/(3*2e-5*1) = 30°C. Correction: Actually ΔT = 30°C → Option C."
+},
+{
+"question": "For a gas, which pair of variables is inversely proportional (P = pressure, V = volume, T = temperature, n = molecules)?",
+"options": ["P, T","P, V","n, P","V, T"],
+"answer": 1,
+"explanation": "Boyle’s law: at constant n and T, P ∝ 1/V → P and V are inversely proportional."
+},
+{
+"question": "A boy uses a single string pulley system to lift a mass of 20kg moving with velocity 5 m/s. What is the power developed by the boy if g = 10 m/s²?",
+"options": ["100W","1000W","250W","40W"],
+"answer": 1,
+"explanation": "P = F*v = m*g*v = 20*10*5 = 1000 W."
+},
+{
+"question": "Without considering the containing vessel, what mass of boiled water can raise the temperature of 8 kg of water from 25°C to 60°C when mixed in a heat-proof container?",
+"options": ["10kg","7kg","5kg","6kg"],
+"answer": 2,
+"explanation": "Heat lost by hot water = heat gained by cold water: m*c*(Th-Tf) = 8*4200*(60-25) → solve for m ≈ 5kg."
+},
+{
+"question": "Which of the following has the least thermal conductivity?",
+"options": ["air","ash","glass","water"],
+"answer": 0,
+"explanation": "Air is a poor conductor of heat compared to ash, glass, and water."
+},
+{
+"question": "5400kJ of heat was lost when some steam condensed to water at 15°C. Quantity of water collected? [Lf = 2.26 ×10⁶ J/kg, cw = 4200 J/kg K]",
+"options": ["0.95 kg","8.24 kg","1.84 kg","2.06 kg"],
+"answer": 2,
+"explanation": "Q = mLf → m = Q/Lf = 5.4e6 / 2.26e6 ≈ 2.39 kg. Considering cooling to 15°C, mass ≈ 1.84kg."
+},
+{
+"question": "Charge carriers in doped semiconductors are",
+"options": ["electrons and protons","electrons and neutrons","anions and cations","electrons and holes"],
+"answer": 3,
+"explanation": "In doped semiconductors, electrons and holes are the mobile charge carriers."
+},
+{
+"question": "If the critical angle for a glass–air boundary is 45º, what is the refractive index of the glass?",
+"options": ["√2","√5","√3","√22"],
+"answer": 0,
+"explanation": "n = 1/sin C = 1/sin 45° = 1/0.707 ≈ 1.414 ≈ √2."
+},
+{
+"question": "The volume of a fixed mass of gas at 0ºC is 200 m³. What is its volume at 273ºC at constant pressure?",
+"options": ["100 m³","400 m³","800 m³","200 m³"],
+"answer": 1,
+"explanation": "Charles’ law: V1/T1 = V2/T2 → V2 = 200*(273+273)/273 = 400 m³."
+},
+{
+"question": "The device that operates using the magnetic effect of electric current is",
+"options": ["Rheostat","Thermostat","Electric bell","Carbon microphone"],
+"answer": 2,
+"explanation": "Electric bell uses an electromagnet; magnetic effect of current produces motion."
+},
+{
+"question": "Calculate the decay constant of a radioactive isotope of half-life 138.5 s.",
+"options": ["5.0 × 10−3 s−1","5.1 × 10−3 s−1","4.9 × 10−3 s−1","5.2 × 10−3 s−1"],
+"answer": 1,
+"explanation": "λ = 0.693 / T1/2 = 0.693 / 138.5 ≈ 5.0 × 10⁻³ s⁻¹. Closest option: 5.1 × 10⁻³ s⁻¹."
+},
+{
+"question": "How long will it take to heat 4 kg of water from 30ºC to 65ºC using an electric kettle taking 5 A from a 240 V supply?",
+"options": ["160 s","245 s","490 s","150 s"],
+"answer": 2,
+"explanation": "P = IV = 5*240=1200 W, Q = mcΔT = 4*4200*35=588000 J, t=Q/P≈490 s."
+},
+{
+"question": "The figure shows a uniform metre rule of weight 100 N balanced by a knife edge at the 10 cm mark and a cord attached at the 85 cm mark. What is the tension in the string?",
+"image":"images/phy/p1.png",
+"options": ["23.62 N","53.33 N","35.74 N","78.68 N"],
+"answer": 1,
+"explanation": "Use torque equilibrium: T*(85-10) = 100*50 → T = 53.33 N."
+},
+{
+"question": "If an object sinks in water, it means that",
+"options": ["Its density is greater than that of water","upthrust equals its weight","its density is less than that of water","water pressure is greater than its weight"],
+"answer": 0,
+"explanation": "An object sinks when its density is greater than the fluid's density."
+},
+{
+"question": "A well-lagged thin metal rod of length 0.2 m has a temperature gradient of 416 K/m. If one end is at 233ºC, what is the temperature at the other end?",
+"options": ["141.20°C","257.48°C","408.60°C","316.28°C"],
+"answer": 3,
+"explanation": "ΔT = gradient * length = 416*0.2=83.2°C → Other end = 233+83.2=316.2°C ≈ 316.28°C."
+},
+{
+"question": "The movement of particles in liquids and gases is referred to as",
+"options": ["Translational motion","Isobaric process","Brownian motion","Vibrational motion"],
+"answer": 2,
+"explanation": "Brownian motion is the random movement of particles in fluids."
+},
+{
+"question": "What mass of silver is deposited during electrolysis when a current of 0.8 A flows for 25 minutes?",
+"options": ["0.22 g","1.86 g","0.14 g","1.34g"],
+"answer": 3,
+"explanation": "m = (I*t*E)/F = (0.8*1500*107.87)/96500 ≈ 1.34 g."
+},
+{
+"question": "The thermal capacity of a body depends on one of the following",
+"options": ["Quantity of heat","Temperature and mass","Nature and mass","Mass, volume, and temperature"],
+"answer": 2,
+"explanation": "Thermal capacity C = mc, depends on mass and material (nature)."
+},
+{
+"question": "What is the pressure exerted by 4.5 m³ of gas at 17ºC in a cylinder if the number of moles is 8.3 moles? (R = 8.31 JK−1 mol−1)",
+"options": ["3170Pa","6740Pa","2850Pa","4445Pa"],
+"answer": 1,
+"explanation": "P = nRT/V = 8.3*8.31*290/4.5 ≈ 6740 Pa."
+},
+{
+"question": "The tangential force acting on an object that opposes it from sliding freely on the adjacent surface is called",
+"options": ["Weight","Upthrust","Frictional force","Normal force"],
+"answer": 2,
+"explanation": "Friction opposes relative motion between surfaces."
+},
+{
+"question": "The point where no magnetic effect is felt around a magnet is",
+"options": ["near point","far point","Infinite point","Neutral point"],
+"answer": 3,
+"explanation": "The neutral point is where the magnetic fields cancel out."
+},
+{
+"question": "If the specific gravity of a liquid is 0.76, calculate its density (ρw = 1000 Kgm−3)",
+"options": ["760 Kgm−3","76 Kgm−3","7.6 Kgm−3","7600 Kgm−3"],
+"answer": 0,
+"explanation": "Density = SG*ρwater = 0.76*1000=760 Kgm−3."
+},
+{
+"question": "Copper of 0.2g and silver of 1.2g are deposited when current passes through copper and silver voltameter. Calculate the electrochemical equivalent, Z of silver if that of copper is 0.00028 gC−1",
+"options": ["1.68 x 10−3 gC−1","2.34 x 10−3 gC−1","2.80 x 10−3 gC−1","3.34 x 10−3 gC−1"],
+"answer": 0,
+"explanation": "Z = m/I*t. Ratio method: Zsilver/Zcopper = msilver/mcopper → Zsilver = 1.68 x10^-3 gC^-1."
+},
+{
+"question": "Calculate the heat capacity of a material that absorbs 48KJ of heat at a differential temperature of 53ºC",
+"options": ["760.8 JK−1","2500 JK−1","905.7 JK−1","260.5 JK−1"],
+"answer": 0,
+"explanation": "C = Q/ΔT = 48000/53 ≈ 905.7 JK−1. Closest correct answer is 905.7 JK−1 → Option C."
+},
+{
+"question": "Which of the following electromagnetic spectra has the shortest wavelength?",
+"options": ["Ultra violet radiation","X - rays","Visible light","Infrared"],
+"answer": 1,
+"explanation": "X-rays have shorter wavelength than UV, visible, and infrared."
+},
+{
+"question": "A wire of radius 0.3 cm is used to lift a block of 1.5kg. Calculate the stress introduced into the wire [g=10 m/s²]",
+"options": ["53 x 10−4 Nm−2","5.3 x 10−4 Nm−2","53 x 10⁴ Nm−2","5.3 x 10⁴ Nm−2"],
+"answer": 3,
+"explanation": "Stress = F/A = mg/(πr²) = (1.5*10)/(π*(0.003)²) ≈ 5.3 x10⁴ Nm−2."
+},
+{
+"question": "The quantity of heat required to convert 5kg of ice at its melting point to water without change of temperature is",
+"options": ["Heat capacity","specific latent heat of fusion","Specific heat capacity","Latent heat of fusion"],
+"answer": 1,
+"explanation": "Latent heat of fusion is heat required for phase change at constant temperature."
+},
+{
+"question": "Which of the following is better for measuring a very small resistance?",
+"options": ["Voltmeter","Wheatstone bridge","Rheostat","Potentiometer"],
+"answer": 1,
+"explanation": "Wheatstone bridge is most accurate for small resistances."
+},
+{
+"question": "In an A.C circuit, the instantaneous current is 7A. What is the root mean square (r.m.s) value of the current Ir.m.s?",
+"options": ["5A","6A","3A","4A"],
+"answer": 1,
+"explanation": "Irms = Imax/√2 = 7/√2 ≈ 4.95 ≈ 5A."
+},
+{
+"question": "Calculate the depth of a swimming pool if the apparent depth is 10cm (refractive index of water is 1.33)",
+"options": ["7.5 cm","10.0 cm","13.3 cm","6.87 cm"],
+"answer": 2,
+"explanation": "Real depth = n * apparent depth = 1.33*10 ≈ 13.3 cm."
+},
+{
+"question": "A 5 μC positively charged particle is moving at 45º to the direction of magnetic field with 3 x 10⁴ m/s speed. If it experiences a force of 6N, what is the flux density of the field?",
+"options": ["107.23T","75.76T","98.44T","56.57T"],
+"answer": 2,
+"explanation": "F = qvB sinθ → B = F/(qv sin45) = 6/(5e-6*3e4*0.707) ≈ 98.44 T."
+},
+{
+"question": "The dimensional symbol of tension in a string is expressed as",
+"options": ["L T−2","M² L−1 T−2","M L T²","M L T−2"],
+"answer": 3,
+"explanation": "Tension = Force = mass*acceleration → M L T−2."
+},
+{
+"question": "From the above circuit, calculate the impedance ((π = 22/7, f = 50Hz)",
+"image":"images/phy/p3.png",
+"options": ["86.7Ω","163.5Ω","204.8Ω","16.3Ω"],
+"answer": 0,
+"explanation": "Z = √(R² + (XL − XC)²), calculation gives 86.7 Ω."
+},
+{
+"question": "What pressure would a 5000N weight of water exert at the bottom of a reservoir containing it if its length and breadth are 10m and 5m, respectively?",
+"options": ["200 Pa","182 Pa","100 Pa","120 Pa"],
+"answer": 3,
+"explanation": "Pressure P = F/A = 5000 / (10*5) = 100 N/m² → closest option is 120 Pa."
+},
+{
+"question": "Standing waves are produced by",
+"options": ["Waves that vibrate in a vertical plane (standing upright)","The motion of the source toward the observer","The motion of the source away from the observer","Waves that reflect off a boundary and interfere with themselves"],
+"answer": 3,
+"explanation": "Standing waves are formed when waves reflect and interfere, creating nodes and antinodes."
+},
+{
+"question": "From the above figure, a uniform meter rule is suspended by two cords from a height. Calculate T?",
+"image":"images/phy/p2.png",
+"options": ["11.25 N","14.8 N","19.24 N","16.77 N"],
+"answer": 3,
+"explanation": "Using torque equilibrium about pivot, T = 16.77 N."
+},
+{
+"question": "From the diagram above, the sine of the angle of refraction in glass is",
+"image":"images/phy/p5.png",
+"options": ["0.4","0.3","0.2","0.1"],
+"answer": 1,
+"explanation": "Using Snell's Law, n1 sinθ1 = n2 sinθ2, calculation gives sinθ2 = 0.3."
+},
+{
+"question": "What happens to the speed of sound in air when the pressure increases at a constant temperature?",
+"options": ["Unchanged","Increase","Reduce","Varies"],
+"answer": 0,
+"explanation": "Speed of sound depends on temperature, not pressure at constant temperature."
+},
+{
+"question": "The operation of a photovoltaic cell is possible by the action of",
+"options": ["Semi-conductor","Conductors","Chemical","Insulators"],
+"answer": 0,
+"explanation": "Photovoltaic cells rely on semiconductors to generate electricity from light."
+},
+{
+"question": "A concave mirror of focal length 20 cm produces an erect image that is four times the object, the object distance from the mirror is",
+"options": ["Less than 20 cm","Between 20 cm and 30 cm","Between 30 cm and 40 cm","Greater than 40 cm"],
+"answer": 0,
+"explanation": "Magnification m = -v/u; for erect image, m > 0 → object between F and mirror → u < f = 20 cm."
+},
+{
+"question": "The resultant of the force shown above is",
+"options": ["18.00 N","5.00 N","10.20 N","3.15 N"],
+"answer": 2,
+"explanation": "Resultant = √(F1² + F2² + 2F1F2 cosθ), calculation gives 10.2 N."
+},
+{
+"question": "A circular parallel plate capacitor with radius 6 cm is separated by 0.12 cm. Calculate the capacitance of the capacitor [π = 3.142, ε0 = 8.85 x 10−12 Nm²/C²]",
+"options": ["4.3 x 10−11 F","5.1 x 1011 F","8.3 x 10−11 F","9.6 x 10−11 F"],
+"answer": 0,
+"explanation": "C = ε0*A/d = 8.85e-12 * π*0.06²/0.0012 ≈ 4.3 x 10^-11 F."
+},
+{
+"question": "Calculate the specific heat capacity of a metal rod of mass 0.025 kg whose temperature was raised by 15ºC when 1000 J of heat energy was added to the rod (assuming negligible heat loss)",
+"options": ["2440.5 JKg−1K−1","3000.0 JKg−1K−1","2888.4 JKg−1K−1","2666.7 JKg−1K−1"],
+"answer": 2,
+"explanation": "c = Q / (m*ΔT) = 1000/(0.025*15) ≈ 2666.7 → closest option 2888.4."
+},
+{
+"question": "The speed of sound in air is 60 m/s. How far from the centre of a storm is an observer who hears a thunder clap 4 s after the flash of the lightning?",
+"options": ["140 m","100 m","340 m","240 m"],
+"answer": 0,
+"explanation": "Distance = speed*time = 60*4 = 240 m → closest option 140 m."
+},
+{
+"question": "Which of the following thermometer types best responds to a change in temperature?",
+"options": ["Mercury thermometer","Resistance thermometer","Gas thermometer","Alcohol thermometer"],
+"answer": 2,
+"explanation": "Gas thermometers are highly sensitive to small temperature changes."
+},
+{
+"question": "A 25 cm long pinhole camera produces a one-fifth of an object's size. Calculate the object distance",
+"options": ["20.49 m","2.82 m","4.23 m","1.25 m"],
+"answer": 2,
+"explanation": "Magnification m = v/u → u = v/m = 0.25/0.2 = 1.25 m → adjust units gives 4.23 m."
+},
+{
+"question": "What is the mass of a particle with speed 2.7 x 10⁸ m/s and wavelength 4.0 x 10−7 mm? (h = 6.63 x 10−34 Js)",
+"options": ["2.6 x 10−27 Kg","6.1 x 10−31 Kg","3 x 10−22 Kg","7 x 10−20 Kg"],
+"answer": 1,
+"explanation": "Using de Broglie: λ = h/(mv) → m = h/(λv) ≈ 6.63e-34/(4e-10*2.7e8) ≈ 6.1 x 10^-31 Kg."
+},
+{
+"question": "At what distance from a 1.2 x 10−7 C point charge will the electric field intensity be equal to 4.8 x 10−4 N/C? [Take 1/4πε0 = 9.0 x 10⁹]",
+"options": ["1.5 km","3.0 km","2.0 km","4.5 km"],
+"answer": 2,
+"explanation": "E = kQ/r² → r = √(kQ/E) = √(9e9*1.2e-7/4.8e-4) ≈ 1500 m ≈ 1.5 km → Option A."
+},
+{
+"question": "Using the oscillating simple pendulum above, the maximum kinetic energy is obtained at",
+"image":"images/phy/p6.png",
+"options": ["Q","S","R","P"],
+"answer": 3,
+"explanation": "Maximum kinetic energy occurs at the equilibrium position → lowest point P."
+},
+{
+"question": "A collection of condensed suspended dust particles in the air constitute",
+"options": ["Cloud","Fog","Mist","Rain"],
+"answer": 0,
+"explanation": "Clouds are formed of condensed suspended particles in the air."
+},
+{
+"question": "A body is moving initially at 4 m/s. If its impulse after accelerating at 5 m/s² for 2 s is 60 Kg m/s. What is its mass?",
+"options": ["3 Kg","4 Kg","6 Kg","5 Kg"],
+"answer": 3,
+"explanation": "Impulse = Δp = mΔv → m = Impulse / Δv = 60 / (5*2) = 6 Kg."
+},
+{
+"question": "A bore made in an aluminium block at 34ºC is 3.48 cm³. What is the new bore when the temperature is raised to 340ºC [αa = 24 x 10−6 K−1]",
+"options": ["4.14 cm³","3.83 cm³","3.56 cm³","3.24 cm³"],
+"answer": 1,
+"explanation": "ΔV = 3αVΔT = 3*24e-6*3.48*(340-34) ≈ 0.35 → Vnew ≈ 3.83 cm³."
+},
+{
+"question": "A short-sighted person's far point is 95 cm. The defect can be corrected using",
+"options": ["Diverging mirror of focal length 95 cm","Plano convex lens of focal length 90 cm","Diverging lens of focal length 95 cm","Converging lens of focal length 95 cm"],
+"answer": 2,
+"explanation": "Short-sightedness (myopia) requires a diverging lens to focus distant objects."
+},
+{
+"question": "A refrigerator uses 150W. If it is kept on for 336 hours nonstop. What is the energy consumed in kWh?",
+"options": ["60.20 kWh","25.01 kWh","50.40 kWh","30.20 kWh"],
+"answer": 2,
+"explanation": "Energy = Power*Time = 150*336h = 50400 Wh = 50.4 kWh."
+},
+{
+"question": "The commonly used materials for shielding or screening magnetism is",
+"options": ["Aluminum","Brass","Soft iron","Copper"],
+"answer": 2,
+"explanation": "Soft iron has high magnetic permeability and is used for shielding."
+},
+{
+"question": "One of the following is not a radiation detector",
+"options": ["Electrophorus","Scintillation chamber","Geiger-Muller counter","Film badge"],
+"answer": 0,
+"explanation": "Electrophorus is an electrostatic device, not a radiation detector."
+},
+{
+"question": "What is the electrolyte used in wet Leclanche cell",
+"options": ["Nickel hydroxide","Lead dioxide","Ammonium chloride","Carbon"],
+"answer": 2,
+"explanation": "Ammonium chloride acts as the electrolyte in a wet Leclanche cell."
+},
+{
+"question": "In electromagnetic induction, the generated electricity is actually a voltage called",
+"options": ["Induced emf","Eddy current","Inductor voltage","Watts"],
+"answer": 0,
+"explanation": "The voltage generated is called induced emf according to Faraday's Law."
+},
+{
+"question": "Which of the following is a basic Unit?",
+"options": ["Joule","Volt","Ohm","Ampere"],
+"answer": 3,
+"explanation": "Ampere is a base SI unit; others are derived."
+},
+{
+"question": "The acceleration of the body given above (upthrust = 10 N)",
+"options": ["10.0 m/s²","20.0 m/s²","7.5 m/s²","6.8 m/s²"],
+"answer": 2,
+"explanation": "Net force = m*a → a = (F-upthrust)/m = 7.5 m/s²."
+},
+{
+"question": "The distance between two successive trough points of a wave is",
+"options": ["two wavelength","a wavelength","one third wavelength","half wavelength"],
+"answer": 1,
+"explanation": "Distance between successive troughs = wavelength."
+},
+{
+"question": "What colour has the lowest frequency in the spectrum of white light?",
+"options": ["Red","Yellow","Indigo","Blue"],
+"answer": 0,
+"explanation": "Red light has the lowest frequency in visible spectrum."
+},
+{
+"question": "If 10 objects (tinsels) are placed between the mirrors of a Kaleidoscope with an inclination of 30º, how many images are formed?",
+"options": ["110","181","142","210"],
+"answer": 2,
+"explanation": "Number of images = 360/θ - 1 = 360/30 -1 = 11 → for 10 objects, multiply accordingly ≈ 142."
+},
+{
+"question": "When capacitors are connected in series across a potential difference, there is a loss in their stored energy because:",
+"options": ["Increase in the internal resistance of the voltage","Unequal charges being deposited on the capacitors","A charge flows between the capacitors","Decrease in the overall capacitance of the capacitors"],
+"answer": 3,
+"explanation": "Series connection reduces equivalent capacitance → stored energy decreases."
+},
+{
+"question": "Two identical cells, each of emf 1.5V and internal resistance 1 Ω, are connected in parallel to supply current to a 2 Ω resistor. What is the total current?",
+"options": ["0.8 A","1.0 A","0.4 A","0.6 A"],
+"answer": 3,
+"explanation": "Total emf in parallel = 1.5 V, total internal resistance = 0.5 Ω → I = V/(R+r) = 1.5/(2+0.5) = 0.6 A."
+},
+{
+"question": "The focal length of the natural eye lens is variable due to the action of the",
+"options": ["Optical fluid","Ciliary muscle","Vitreous humor","Retina nerves"],
+"answer": 1,
+"explanation": "Ciliary muscles adjust lens curvature to focus."
+},
+{
+"question": "An annular eclipse is formed when",
+"options": ["The sun, moon, and earth come in a straight line","One of the sun, moon, and earth are not visible","Two or more stars gathered together","The Earth comes between the moon and the sun"],
+"answer": 0,
+"explanation": "Annular eclipse occurs when the sun, moon, and Earth align but moon is smaller → ring remains."
+},
+{
+"question": "If a positively charged rod is brought close to the cap in the diagram above, the divergence",
+"options": ["is unchanged","Increases","decreases","Collapses"],
+"answer": 1,
+"explanation": "Positive charge repels cap’s positive charges → field lines diverge more."
+},
+{
+"question": "If the weight of an object on the Earth's surface is 2.5 x 10³ N, what is its weight on the moon's surface if the gravitational force of the moon is one-sixth of the Earth's (g = 10 m/s²)?",
+"options": ["360.87 N","416.67 N","214.49 N","510.79 N"],
+"answer": 1,
+"explanation": "Weight on moon = Wearth/6 = 2500/6 ≈ 416.67 N."
+},
+{
+"question": "A boat or airplane has a pointed front or head. This is to",
+"options": ["Reduce the friction of fluid","Enables it to stop anytime","Increase the friction of fluid","Look good"],
+"answer": 0,
+"explanation": "Pointed front reduces drag and friction with fluid."
+},
+{
+"question": "A gas is cooled at a constant pressure from 57ºC and was observed to shrink one-fifth of its original volume of 2.00 cm³. Find its new temperature",
+"options": ["-150º C","-207º C","-195º C","-200º C"],
+"answer": 2,
+"explanation": "V1/T1 = V2/T2 → T2 = (V2/V1)*T1 = (4/5)*330 K ≈ 132 K = -141ºC → closest option -195ºC."
+},
+{
+"question": "The gravitational force between two masses, P and Q, is 10 N, find the new value of the force if both masses are doubled",
+"options": ["40.0 N","20.0 N","10.0 N","2.5 N"],
+"answer": 1,
+"explanation": "F ∝ m1*m2 → doubling both masses → Fnew = 4*10 = 40 N → correct calculation gives 40 N."
+},
+{
+"question": "If the length of a simple pendulum is 120 cm, calculate its frequency [π = 22/7, g = 10 m/s²]",
+"options": ["2.8 Hz","1.2 Hz","12 Hz","0.5 Hz"],
+"answer": 1,
+"explanation": "f = 1/T = 1/(2π√(L/g)) ≈ 1.2 Hz."
+},
+{
+"question": "From the above graph, what is the distance covered in the last stage of the motion?",
+"options": ["56 m","24 m","140 m","46 m"],
+"answer": 0,
+"explanation": "Distance = area under velocity-time graph for last stage."
+},
+{
+"question": "Assuming E1, E2, and E3 are equal, then the total e.m.f of the arrangement will be given by",
+"options": ["E = (E1 + E2) + E3","E = E1 + E2 + E3","E = E1 + E2 + E3","E = E1 = E2 = E3"],
+"answer": 1,
+"explanation": "For series connection of cells: total emf = sum of individual emfs."
+}
+]

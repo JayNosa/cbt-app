@@ -1,0 +1,334 @@
+[
+{
+ "question": "The coach has asked the Bright Rangers to be paid their -6- salaries and -7- so as to  –8—them to victory against Mamelodi Sundowns of South Africa in Saturday’s all-important CAF Champions League Match.Bright Rangers are the third in group B with four points –9—many matches and need to –10—defeat at second-placed Al – Ahleir salaries –13—so that they can play the game of their lives. The government has done very well, but it will be a big morale –14—to get paid for them to go out there and play. The Coach informed MTN Football.com that the Bright Rangers plan to employ the counter –15—to get a result in Cario.",
+"options": []
+},
+{
+"question": "--6--",
+"options": ["late", "owed", "outstanding", "leftover"],
+"answer": 2,
+"explanation": "Outstanding salaries means salaries that have not yet been paid."
+},
+
+{
+"question": "--7--",
+"options": ["match wages", "match fees", "match bonuses", "match payments"],
+"answer": 2,
+"explanation": "Players are usually paid match bonuses."
+},
+
+{
+"question": "--8--",
+"options": ["push", "spur", "move", "instigate"],
+"answer": 1,
+"explanation": "Spur means to encourage or motivate."
+},
+
+{
+"question": "--9--",
+"options": ["at", "in", "from", "with"],
+"answer": 3,
+"explanation": "The correct preposition used with points in competitions is 'with'."
+},
+
+{
+"question": "--10--",
+"options": ["aford", "afford", "avoid", "annul"],
+"answer": 2,
+"explanation": "The correct expression is 'avoid defeat'."
+},
+{
+"question": "May your road be rough. I am not cursing you: I am wishing you what I wish myself every year, I therefore repeat, may you have a hard time this year.May there be troubles for you this year. If you are not sure of what to say back, why not just say “same to you” – I ask for no more. Our successes are conditioned by the amount of risk we are about to take. Earlier today, I visited a local farmer about five kilometers from where I live. He could not have been 55, but he said he was already too old to farm vigorously. He still suffered, he said, from the energy he displayed as a farmer in his younger days. Around his hut were two pepperbushes. There were cocoyam growing around him. There were snail shells which had given him meat. There must have been more snails around the banana trees than I saw. He hardly ever went to town to buy things. He was self-sufficient. The car, the television or radio and the newspaper were things he could live without. He had no ambition whatsoever, he told me.I am not sure if you are already envious of him, but were we all to revert to such a life, we would be driven back like aimless sheep to cave dwelling. On the other hand, try to put yourself in the shoes of the Russian or American astronauts. Any moment you are shot into space, you have to be mentally alert, else, if you forget what to do, one of the things that might happen to you is that you could forever become a satellite going round until you die of starvation, and even then, your dead body would continue the gyration. Naturally, they may have some slight foreboding on the contingency of their non-return. However, it is their courage for going in spite of these apprehensions that makes the world hail them so loudly today.",
+"options":[]
+ },
+{
+"question": "According to the passage, success depends on ____.",
+"options": ["challenges", "brawn", "risks", "brain"],
+"answer": 2,
+"explanation": "The passage states that success depends on the risks people are willing to take."
+},
+
+{
+"question": "What sort of life, according to the passage, will drive people back like aimless sheep to cave dwelling?",
+"options": ["life without risks", "life without science and technology", "life without ambition", "life without hope"],
+"answer": 0,
+"explanation": "A life without risks will cause people to become stagnant."
+},
+
+{
+"question": "'Rough' in the first sentence of the passage means ____.",
+"options": ["mountains and molehills", "the dangers attributed to space travel", "challenges that will breed opportunities", "difficulties"],
+"answer": 2,
+"explanation": "The writer refers to challenges that create opportunities."
+},
+
+{
+"question": "According to the passage, astronauts ____.",
+"options": ["are always successful", "always do what is expected of them", "know they may not return from their journey into space", "have courage and mental stability"],
+"answer": 2,
+"explanation": "Astronauts are aware of the possibility of not returning from space."
+},
+{
+"question": "The farmer in the passage ____.",
+"options": ["used to be self-sufficient", "had a dream to expand his farm", "is more envied than the astronauts", "lives a life too simple"],
+"answer": 3,
+"explanation": "The passage describes the farmer as living a very simple life."
+},
+{
+"question": "With the most profound respect to the members of the Senate, I do not think that it is within the competence of that ...1... body to pass a motion to ...2... the executive action of the President. The Senate is ...3... of the National Assembly. But it is not by itself alone the National Assembly. One can imagine the confusion, which would be created if the ...4... were to take a view diametrically opposed to that reflected in the Senate resolution. The strongest objection to the action of the Senate in passing the resolution is the fact that it constituted itself the ...5... as well as the judge of the constitutionality of the action of the President. The function of the Senate is to ...6... laws. But the Senate has no authority or ...7... to control the President in the exercise of his ...8... powers. It cannot by a mere resolution or motion give any directive to the President regarding the exercise of his powers nor can it undo what the President has done in the exercise of those powers. The only way in which the exercise of the powers of the President can be ...9... is by ...10... of the National Assembly.",
+ "options": []
+},
+{
+"question": "__1__",
+"options": ["executive", "legislative", "judicial", "administrative"],
+"answer": 1,
+"explanation": "The Senate is a legislative body."
+},
+{
+"question": "--2--",
+"options": ["modify", "nullify", "order", "enforce"],
+"answer": 1,
+"explanation": "Nullify means to make something legally void."
+},
+{
+"question": "__3__",
+"options": ["an anchor", "a portion", "a wing", "an arm"],
+"answer": 3,
+"explanation": "The Senate is an arm of the National Assembly."
+},
+{
+"question": "__4__",
+"options": ["Judiciary", "Executive Council", "House of Representatives", "National Assembly"],
+"answer": 2,
+"explanation": "The House of Representatives is the other chamber."
+},
+{
+"question": "__5__",
+"options": ["plaintiff", "attorney", "defendant", "litigant"],
+"answer": 3,
+"explanation": "Litigant refers to a party involved in a lawsuit."
+},
+{
+"question": "__6__",
+"options": ["compose", "enact", "annul", "create"],
+"answer": 1,
+"explanation": "The Senate enacts laws."
+},
+{
+"question": "__7__",
+"options": ["power", "strength", "dynamism", "might"],
+"answer": 0,
+"explanation": "Power is the correct constitutional term."
+},
+{
+"question": "__8__",
+"options": ["executive", "judicial", "authoritative", "official"],
+"answer": 0,
+"explanation": "The President exercises executive powers."
+},
+{
+"question": "__9__",
+"options": ["modified", "regulated", "standardized", "ordered"],
+"answer": 1,
+"explanation": "The powers can be regulated by law."
+},
+{
+"question": "__10__",
+"options": ["a Decree", "bill", "an Act", "a motion"],
+"answer": 2,
+"explanation": "An Act of the National Assembly is required."
+},
+  {
+    "question": "Choose the word that has the same rhyme scheme as the word 'Day'.",
+    "options": ["Dare", "Anime", "Flight", "Ball"],
+    "answer": 1,
+    "explanation": "'Day' rhymes with the long /ei/ sound. 'Anime' has the same ending sound."
+  },
+  {
+    "question": "Without our relentless campaigns, we might ______ sure of victory in the race for the National Assembly.",
+    "options": ["be never", "never have been", "never had been", "have never be"],
+    "answer": 1,
+    "explanation": "The correct conditional structure is 'might never have been'."
+  },
+  {
+    "question": "Choose the option that has the same vowel sound as the underlined vowel in 'naked'.",
+    "options": ["friend", "bead", "fed", "bid"],
+    "answer": 1,
+    "explanation": "The vowel sound /iː/ appears in 'bead'."
+  },
+  {
+    "question": "James and Henry were at daggers drawn when I knew them. This means that they",
+    "options": [
+      "were always angry with each other",
+      "always wore daggers",
+      "were good at drawing daggers",
+      "were fighting everybody"
+    ],
+    "answer": 0,
+    "explanation": "The idiom 'at daggers drawn' means being in constant conflict."
+  },
+  {
+    "question": "The gradual process of transition to civilian rule came to an ______ end.",
+    "options": ["unhappy", "unnecessary", "abrupt", "anticipated"],
+    "answer": 2,
+    "explanation": "'Abrupt' means sudden, which contrasts with gradual."
+  },
+  {
+    "question": "Peter and Jane love each other ______ the difficulties they face.",
+    "options": ["therefore", "despite", "however", "besides"],
+    "answer": 1,
+    "explanation": "'Despite' means in spite of."
+  },
+  {
+    "question": "I was skeptical about the story she told me.",
+    "options": ["doubtful", "convinced", "ignorant", "confused"],
+    "answer": 0,
+    "explanation": "'Skeptical' means doubtful."
+  },
+  {
+    "question": "If he were here, it could be more fun.",
+    "options": [
+      "He did not show up and so the occasion lacked much fun",
+      "He was expected but did not show up to liven up the occasion",
+      "There was no fun because he was not present",
+      "He was being expected to supply more fun"
+    ],
+    "answer": 0,
+    "explanation": "The sentence implies the event lacked fun because he was absent."
+  },
+  {
+    "question": "Though he is our elected representative, he often takes a rather jaundiced view of our problems.",
+    "options": [
+      "He takes a rather hazy view of our problems",
+      "He takes an unfavourable position concerning our problems",
+      "He takes a rather forceful view of our problems",
+      "He takes a sickly view of our problems"
+    ],
+    "answer": 1,
+    "explanation": "'Jaundiced view' means biased or negative view."
+  },
+  {
+    "question": "Choose the word with the same consonant sound as the one represented by the letter 'P' in 'Pin'.",
+    "options": ["Psychology", "Pneumonia", "Pseudonym", "Pragmatic"],
+    "answer": 3,
+    "explanation": "In 'pragmatic', the 'p' sound is pronounced /p/ like in 'pin'."
+  },
+  {
+    "question": "Choose the appropriate stress pattern for the word 'Fluency'.",
+    "options": ["flu-EN-cy", "flu-en-CY", "flu-en-cy", "FLU-en-cy"],
+    "answer": 3,
+    "explanation": "Primary stress falls on the first syllable: FLU-en-cy."
+  },
+  {
+    "question": "Victor played the role of a haughty prince.",
+    "options": ["haunted", "modest", "disturbed", "angry"],
+    "answer": 1,
+    "explanation": "'Haughty' means arrogant; opposite is 'modest'."
+  },
+  {
+    "question": "Choose the word that rhymes with 'battle'.",
+    "options": ["raffle", "latter", "bitter", "kettle"],
+    "answer": 1,
+    "explanation": "'Battle' rhymes with 'latter'."
+  },
+  {
+    "question": "Bisi has become an indispensable member of staff.",
+    "options": ["vital", "principal", "dedicated", "effective"],
+    "answer": 0,
+    "explanation": "'Indispensable' means essential or vital."
+  },
+  {
+    "question": "My father is parsimonious.",
+    "options": ["thrifty", "frugal", "generous", "ungenerous"],
+    "answer": 2,
+    "explanation": "'Parsimonious' means extremely stingy; opposite is 'generous'."
+  },
+  {
+    "question": "Pick out the option with a different rhyme.",
+    "options": ["Roar", "Four", "Growl", "Bore"],
+    "answer": 2,
+    "explanation": "'Growl' has a different vowel sound."
+  },
+  {
+    "question": "Choose the correct stress pattern for 'category'.",
+    "options": ["cat-e-GO-ry", "CAT-e-go-ry", "cat-e-go-RY", "cat-E-go-ry"],
+    "answer": 1,
+    "explanation": "Primary stress falls on the first syllable: CAT-e-go-ry."
+  },
+  {
+    "question": "The boss is quite inflexible once he has made up his mind.",
+    "options": ["wicked", "relaxed", "excited", "unyielding"],
+    "answer": 3,
+    "explanation": "'Inflexible' means not willing to change, i.e., unyielding."
+  },
+  {
+    "question": "My mother is a shrewd businesswoman.",
+    "options": ["reliable", "resourceful", "orderly", "gullible"],
+    "answer": 3,
+    "explanation": "'Shrewd' means clever in business; opposite is 'gullible'."
+  },
+  {
+    "question": "The guest would have arrived earlier but he was ______ in traffic.",
+    "options": ["held down", "held up", "held about", "held off"],
+    "answer": 1,
+    "explanation": "'Held up' means delayed."
+  },
+{
+"question": "What was the common ritual at the morning assembly at Stardom on Tuesdays and Thursdays?",
+"options": [
+"Christian and Muslim Prayers.",
+"Words of Exaltation.",
+"The second stanza of the national anthem.",
+"The principal’s address."
+],
+"answer": 1,
+"explanation": "At Stardom School, the students usually recited Words of Exaltation during the Tuesday and Thursday morning assemblies."
+},
+{
+"question": "How much was the boarding house fee per session at Stardom before it was reduced?",
+"options": [
+"One hundred and sixty three thousand naira",
+"Two hundred and fifty thousand naira",
+"One hundred and sixty thousand naira",
+"Ninety three thousand naira"
+],
+"answer": 0,
+"explanation": "The boarding house fee before it was reduced was one hundred and sixty three thousand naira."
+},
+
+{
+"question": "Who instructed the Chemistry teacher to conclude the assembly after Mr Bepo burst into tears?",
+"options": [
+"The principal.",
+"The Managing Director.",
+"The Vice Principal.",
+"The school nurse."
+],
+"answer": 2,
+"explanation": "The Vice Principal instructed the Chemistry teacher to conclude the assembly after Mr Bepo became emotional."
+},
+
+{
+"question": "Why did the Vice Principal contact the MD after Mr Bepo’s crying incident at the assembly?",
+"options": [
+"To arrange an emergency meeting.",
+"Because parents were calling with concerns.",
+"To announce the principal’s retirement.",
+"To discuss boarding fee reductions."
+],
+"answer": 1,
+"explanation": "The Vice Principal contacted the Managing Director because parents had started calling with concerns about the incident."
+},
+
+{
+"question": "The principal was nicknamed 'The Lekki Headmaster' because...",
+"options": [
+"He lived in Lekki during his time as a headmaster.",
+"He humorously imitated characters from the Village Headmaster.",
+"He introduced a new curriculum in the school.",
+"He founded Stardom Kiddies School."
+],
+"answer": 1,
+"explanation": "The nickname came from his humorous imitation of characters from the popular television series 'Village Headmaster'."
+}
+]

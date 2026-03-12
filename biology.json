@@ -1,0 +1,662 @@
+[
+    {
+      "question": "The major building block of an organism is...",
+      "options": ["Nitrogen", "Carbon", "Water", "Sulphur"],
+      "answer": "B",
+      "explanation": "Carbon is the fundamental building block of life because it can form stable bonds with many elements, allowing it to form the complex molecules (DNA, proteins, lipids) found in all living organisms."
+    },
+    {
+      "question": "The process by which plants loss water to the atmosphere is",
+      "options": ["transpiration", "guttation", "translocation", "evaporation"],
+      "answer": "A",
+      "explanation": "Transpiration is the biological process where water vapor is lost through the stomata of plant leaves."
+    },
+    {
+      "question": "The organism belongs to kingdom",
+      "image":"images/bio/b1.png",
+      "options": ["monera", "protista", "fungi", "animalia"],
+      "answer": "B",
+      "explanation": "Based on typical JAMB patterns for this specific question (often showing Amoeba or Euglena), these unicellular eukaryotes belong to Kingdom Protista."
+    },
+    {
+      "question": "The formation of cilia and flagella in living cells is carried out with the help of",
+      "options": ["ribosome", "lysosome", "centriole", "plastid"],
+      "answer": "C",
+      "explanation": "Centrioles organize the microtubule assembly that forms the structural framework for cilia and flagella."
+    },
+    {
+      "question": "The food nutrient with the highest energy value is",
+      "options": ["protein", "carbohydrate", "lipid", "minerals"],
+      "answer": "C",
+      "explanation": "Lipids (fats) provide about 9 kcal/g, which is more than double the energy provided by carbohydrates or proteins (4 kcal/g)."
+    },
+    {
+      "question": "Bilateral symmetry, cylindrical bodies and double openings are characteristic features of",
+      "options": ["nematodes", "hydra", "protozoa", "protists"],
+      "answer": "A",
+      "explanation": "Nematodes (roundworms) have unsegmented cylindrical bodies with a complete digestive tract (mouth and anus) and bilateral symmetry."
+    },
+    {
+      "question": "Mouth part adapted for piercing and sucking is found in",
+      "options": ["housefly", "grasshopper", "mosquito", "cockroach"],
+      "answer": "C",
+      "explanation": "Mosquitoes have specialized proboscis designed to pierce skin and suck blood."
+    },
+    {
+      "question": "The web-feet of frogs and toads is basically for",
+      "options": ["leaping", "walking", "swimming", "mating"],
+      "answer": "C",
+      "explanation": "The webbing between toes increases surface area, acting like paddles to push against water for efficient swimming."
+    },
+    {
+      "question": "The part of the inner ear that is responsible for hearing is",
+      "options": ["sacculus", "cochlea", "utriculus", "ampullae"],
+      "answer": "B",
+      "explanation": "The cochlea is the spiral-shaped part of the inner ear containing the Organ of Corti, which converts sound vibrations into nerve impulses."
+    },
+    {
+      "question": "The changes of living organisms over generation is referred to as",
+      "options": ["human evolution", "organic evolution", "physical evolution", "chemical evolution"],
+      "answer": "B",
+      "explanation": "Organic evolution is the process of gradual change in the inherited traits of a population over successive generations."
+    },
+    {
+      "question": "In a cross involving a heterozygous red flower plant (Rr) and a white flowered plant (rr). What is the probability that the offspring will be Rr?",
+      "options": ["1/2", "1", "2", "1/4"],
+      "answer": "A",
+      "explanation": "A cross between Rr and rr yields 50% Rr and 50% rr. Therefore, the probability is 1/2."
+    },
+    {
+      "question": "Inbreeding is highly discouraged in humans because it may",
+      "options": ["increase the death rate of new born", "lead to the birth of dwarfs", "lead to high rate of competition among offspring", "lead to outbreak of hereditary diseases"],
+      "answer": "D",
+      "explanation": "Inbreeding increases the chance of offspring inheriting two copies of harmful recessive alleles, leading to genetic disorders."
+    },
+    {
+      "question": "One main feature of trees in the savanna habitat is the possession of",
+      "options": ["large, leathery leaves", "straight slender stems with branches near the top", "thin, smooth barks", "thick, corky bark"],
+      "answer": "D",
+      "explanation": "Thick, corky bark protects savanna trees from the frequent bushfires common in that ecosystem."
+    },
+    {
+      "question": "In the diagram, the zone labelled II is called",
+      "image":"images/bio/b2.png",
+      "options": ["supra-tidal zone", "pelagic zone", "littoral zone", "benthic zone"],
+      "answer": "C",
+      "explanation": "In marine biology diagrams, the zone between high and low tide is the littoral (intertidal) zone."
+    },
+    {
+      "question": "Which of the following structures enables the exchange of gases in insects?",
+      "options": ["skin", "tracheae", "Malpighian tubules", "flame cell"],
+      "answer": "B",
+      "explanation": "Insects breathe through a network of tubes called tracheae that open to the outside via spiracles."
+    },
+    {
+      "question": "The total number of ATP produced during glycolysis is",
+      "options": ["3 molecules", "2 molecules", "4 molecules", "6 molecules"],
+      "answer": "B",
+      "explanation": "While 4 ATP are actually generated, 2 are consumed in the initial steps, resulting in a net yield of 2 ATP per glucose molecule."
+    },
+    {
+      "question": "The diagram is",
+      "image":"images/bio/b3.png",
+      "options": ["circulatory system", "reproductive system", "urinary system", "nervous system"],
+      "answer": "C",
+      "explanation": "Usually, this JAMB question displays the kidney, ureter, and bladder, which comprise the urinary system."
+    },
+    {
+      "question": "Bile is a greenish alkaline liquid which is stored in the",
+      "options": ["gall bladder", "liver", "stomach", "pancreas"],
+      "answer": "A",
+      "explanation": "Bile is produced by the liver but concentrated and stored in the gall bladder until needed for digestion."
+    },
+    {
+      "question": "A medium texture soil with high organic matter is",
+      "options": ["clay", "loamy", "humus", "sandy"],
+      "answer": "B",
+      "explanation": "Loamy soil is a mixture of sand, silt, and clay, providing a medium texture ideal for agriculture when rich in organic matter."
+    },
+    {
+      "question": "One of the following is an example of discontinuous variation",
+      "options": ["shape of the head", "blood group", "body complexion", "pointed nose"],
+      "answer": "B",
+      "explanation": "Blood groups (A, B, AB, O) are distinct categories with no intermediates, making them examples of discontinuous variation."
+    },
+    {
+      "question": "The type of variation where there are no remarkable differences between the two extreme individuals is called",
+      "options": ["continuous variation", "morphological variation", "physiological variation", "discontinuous variation"],
+      "answer": "A",
+      "explanation": "Continuous variation shows a range of phenotypes between two extremes (like height or weight) with no clear-cut categories."
+    },
+    {
+      "question": "The transmission of diseases through contamination of food is an economic importance of",
+      "options": ["mosquitoes", "cockroaches", "butterflies", "bees"],
+      "answer": "B",
+      "explanation": "Cockroaches are mechanical vectors that carry pathogens from sewers and waste onto food surfaces."
+    },
+    {
+      "question": "Bryophyte is an intermediate group between higher algae and",
+      "options": ["thallophyte", "pteridophyte", "spermatophyte", "tracheophyte"],
+      "answer": "B",
+      "explanation": "Bryophytes (mosses) represent the transition from aquatic algae to terrestrial vascular plants (pteridophytes like ferns)."
+    },
+    {
+      "question": "Ecological succession can result from",
+      "options": ["newly formed habitat", "habitat with abundant food", "habitat with space and light", "population of plants on a fertile land"],
+      "answer": "A",
+      "explanation": "Primary succession specifically begins on newly formed surfaces where no soil or life previously existed."
+    },
+    {
+      "question": "The first organism evolved from which of the following habitat?",
+      "options": ["terrestrial", "arboreal", "aquatic", "desert"],
+      "answer": "C",
+      "explanation": "Life is believed to have originated in the primitive oceans (aquatic environment) billions of years ago."
+    },
+    {
+      "question": "Which of these pair of substances must be present for a seed to germinate in a laboratory set-up?",
+      "options": ["microbes and water", "heat and water", "soil and manure", "heat and microbe"],
+      "answer": "B",
+      "explanation": "The basic requirements for germination are Water, Oxygen, and a suitable Temperature (heat)."
+    },
+    {
+      "question": "A fruit formed from one flower with many carpels is referred to as",
+      "options": ["simple", "multiple", "aggregate", "false"],
+      "answer": "C",
+      "explanation": "Aggregate fruits (like strawberries or raspberries) develop from a single flower that has many separate ovaries (carpels)."
+    },
+    {
+      "question": "Which of the following plant is found in the ground layer of a tropical rainforest in Nigeria?",
+      "options": ["obeche", "liverwort", "mahogany", "oil palm"],
+      "answer": "B",
+      "explanation": "Liverworts are small, non-vascular plants that thrive in the damp, shaded forest floor (ground layer)."
+    },
+    {
+      "question": "The endocrine gland that is located in the part labelled I is",
+      "image":"images/bio/b4.png",
+      "options": ["thyroid", "adrenal", "parathyroid", "pituitary"],
+      "answer": "D",
+      "explanation": "In head/brain diagrams for endocrine glands, label I usually points to the pituitary gland at the base of the brain."
+    },
+    {
+      "question": "Which of the following processes takes place in the carbon cycle?",
+      "options": ["evaporation", "nitrification", "combustion", "transpiration"],
+      "answer": "C",
+      "explanation": "Combustion (burning of fossil fuels or wood) releases carbon dioxide into the atmosphere."
+    },
+    {
+      "question": "Which of the following plants shows hypogeal germination?",
+      "options": ["castor oil", "groundnut", "maize", "orange"],
+      "answer": "C",
+      "explanation": "In maize, the cotyledon remains below the ground during germination (hypogeal)."
+    },
+    {
+      "question": "In vascular plants, xylem tissue is responsible for",
+      "options": ["transportation of water", "translocation of food", "transportation of hormones", "storage of sugar"],
+      "answer": "A",
+      "explanation": "Xylem transports water and dissolved minerals upwards from the roots to the leaves."
+    },
+    {
+      "question": "The causative agent of tuberculosis is",
+      "options": ["virus", "bacteria", "protozoa", "fungi"],
+      "answer": "B",
+      "explanation": "Tuberculosis is caused by the bacterium Mycobacterium tuberculosis."
+    },
+    {
+      "question": "Which of these is a respiratory organ in mammals?",
+      "options": ["skin", "mouth", "heart", "lungs"],
+      "answer": "D",
+      "explanation": "Lungs are the primary organs for gas exchange in all mammals."
+    },
+    {
+      "question": "Which of the Nigeria states is Northern guinea savanna located?",
+      "options": ["Borno", "Kano", "Oyo", "Kwara"],
+      "answer": "B",
+      "explanation": "Kano lies within the Northern Guinea Savanna belt of Nigeria."
+    },
+    {
+      "question": "Darwin's theory of evolution is based on the principle of",
+      "options": ["use and disuse of organ", "natural selection", "acquired characteristics", "mutation"],
+      "answer": "B",
+      "explanation": "Charles Darwin proposed 'Natural Selection' as the mechanism of evolution in 'On the Origin of Species'."
+    },
+    {
+      "question": "Similar structures that are modified to work in different ways in different organisms are referred to as",
+      "options": ["homologous structures", "analogous structures", "divergent structures", "convergent structures"],
+      "answer": "A",
+      "explanation": "Homologous structures share a common evolutionary origin but may perform different functions (e.g., human arm and bird wing)."
+    },
+    {
+      "question": "One of the ways of controlling Schistosomiasis is by",
+      "options": ["destroying water snails and water weeds", "clearing the bushes around the house", "washing hands after using the toilet", "properly washing fruits before eating them"],
+      "answer": "A",
+      "explanation": "Water snails are intermediate hosts for the Schistosoma parasite; eliminating them breaks the life cycle."
+    },
+    {
+      "question": "The central nervous system comprises of",
+      "options": ["brain and somatic", "brain and spinal cord", "spinal cord and somatic", "brain only"],
+      "answer": "B",
+      "explanation": "The CNS is made up of the brain and the spinal cord."
+    },
+    {
+      "question": "The organelle that shows the organism has plant characteristics is",
+      "image":"images/bio/b5.png",
+      "options": ["I", "II", "III", "IV"],
+      "answer": "C",
+      "explanation": "In diagrams of Euglena (common in JAMB), the presence of chloroplasts (often labeled III) indicates plant-like nutrition."
+    },
+    {
+      "question": "Reproduction in paramecium is by",
+      "options": ["binary fission", "budding", "spore formation", "fragmentation"],
+      "answer": "A",
+      "explanation": "Paramecium typically reproduces asexually via transverse binary fission."
+    },
+    {
+      "question": "A community with a population of 2,310,000 people living in an area of 2,310 sq km has a population density of",
+      "options": ["10000", "10", "100", "1000"],
+      "answer": "D",
+      "explanation": "Density = Population / Area. $2,310,000 / 2,310 = 1,000$ persons per square kilometer."
+    },
+    {
+      "question": "A succession that occurs in an area where there are no pre-existing community is called",
+      "options": ["tertiary succession", "primary succession", "post-primary succession", "secondary succession"],
+      "answer": "B",
+      "explanation": "Primary succession is the colonization of a habitat that has never supported life before."
+    },
+    {
+      "question": "Which of the following processes releases oxygen to the atmosphere?",
+      "options": ["Respiration", "Combustion", "Decomposition", "photosynthesis"],
+      "answer": "D",
+      "explanation": "Photosynthesis uses CO2 and water to produce glucose, releasing Oxygen as a byproduct."
+    },
+    {
+      "question": "The depressed side of paramecium which is lined with cilia leads to a tube-like structure called",
+      "options": ["anal pore", "oral groove", "gullet", "food vacuole"],
+      "answer": "C",
+      "explanation": "The oral groove leads to the gullet (cytopharynx) where food vacuoles are formed."
+    },
+    {
+      "question": "The rhizoid of liverwort is",
+      "options": ["unicellular and unbranched", "multicellular and branched", "unicellular and branched", "multicellular and unbranched"],
+      "answer": "A",
+      "explanation": "Liverworts possess unicellular, unbranched rhizoids, unlike mosses which have multicellular rhizoids."
+    },
+    {
+      "question": "In glycolysis, glucose is broken down through series of reactions in the presence of enzyme and absence of oxygen to produce",
+      "options": ["Acetyl-coenzyme + ATP", "Phosphorylated glucose", "pyruvic acid + ATP", "Amino acid"],
+      "answer": "C",
+      "explanation": "The end product of glycolysis is two molecules of pyruvic acid and a net gain of ATP."
+    },
+    {
+      "question": "Gaseous exchange takes place through the plasma membrane in",
+      "options": ["hydra", "paramecium", "flatworm", "earthworm"],
+      "answer": "B",
+      "explanation": "As a unicellular organism, Paramecium exchanges gases directly across its cell membrane via simple diffusion."
+    },
+    {
+      "question": "One of the characteristics of secondary succession is that it",
+      "options": ["starts on a bare surface", "takes longer time to reach climax", "starts on already colonized surface", "starts with low organism"],
+      "answer": "C",
+      "explanation": "Secondary succession occurs in areas where a previous community existed but was destroyed (e.g., by fire or clearing), so the soil already exists."
+    },
+    {
+      "question": "One of the components of xylem tissue is",
+      "options": ["companion cell", "tracheid", "sieve tube", "epidermal"],
+      "answer": "B",
+      "explanation": "Xylem is composed of tracheids, vessels, xylem fibers, and xylem parenchyma. Companion cells and sieve tubes are components of phloem."
+    },
+    {
+      "question": "Which of the following statements explains the theory of natural selection?",
+      "options": ["There is no struggle for existence", "New species get better adaptation", "The weaker offspring are eliminated", "Unused structures disappear later"],
+      "answer": "C",
+      "explanation": "Natural selection suggests that individuals with less favorable traits (the 'weaker') are less likely to survive and reproduce, effectively eliminating those traits from the population."
+    },
+    {
+      "question": "The chemical and physical composition of soil is an example of",
+      "options": ["climatic factor", "topographic factor", "Edaphic factor", "chemical factor"],
+      "answer": "C",
+      "explanation": "Edaphic factors refer specifically to soil conditions, including its physical, chemical, and biological properties."
+    },
+    {
+      "question": "The abiotic factor that affect the population growth of an organism is",
+      "options": ["predator", "rainfall", "food shortage", "disease"],
+      "answer": "B",
+      "explanation": "Abiotic factors are non-living components of an ecosystem. Rainfall is abiotic, while predators, food, and disease are biotic (living) factors."
+    },
+    {
+      "question": "The cells responsible for transmitting messages to the effectors are",
+      "options": ["motor neurons", "sensory neurons", "hair cells", "relay neurons"],
+      "answer": "A",
+      "explanation": "Motor neurons carry impulses away from the central nervous system to effectors like muscles or glands to trigger a response."
+    },
+    {
+      "question": "The oxygen transported to all parts of the body during blood circulation is used for the",
+      "options": ["growth and development of cells", "removal of waste products", "release of energy from food", "formation of carboxyl haemoglobin"],
+      "answer": "C",
+      "explanation": "Oxygen is essential for aerobic respiration, where it acts as the final electron acceptor to release energy (ATP) from glucose."
+    },
+    {
+      "question": "After fertilization in plants, the zygote develops into",
+      "options": ["fruit", "an embryo", "seed", "an endosperm"],
+      "answer": "B",
+      "explanation": "In the life cycle of a plant, the zygote undergoes cell division to become the embryo. The ovule becomes the seed, and the ovary becomes the fruit."
+    },
+    {
+      "question": "The organ is responsible for",
+      "image":"images/bio/b6.png",
+      "options": ["production of heat", "osmoregulation", "vasoconstriction", "production of hormones"],
+      "answer": "B",
+      "explanation": "This question typically features the kidney, which is the primary organ for osmoregulation (maintaining water and salt balance)."
+    },
+    {
+      "question": "Which of the following evidences of evolution employs the use of radio-isotope dating?",
+      "options": ["comparative anatomy", "Embryology", "Fossil records", "vestigial organs"],
+      "answer": "C",
+      "explanation": "Radio-isotope dating is used to determine the age of fossils by measuring the decay of radioactive elements within the rock layers they are found in."
+    },
+    {
+      "question": "Pentadactyl forelimb of vertebrate function due to differences in environment is",
+      "options": ["comparative anatomy", "physiological evidence", "embryological evidence", "fossil records"],
+      "answer": "A",
+      "explanation": "The study of the pentadactyl limb across different species (divergent evolution) is a classic example of comparative anatomy."
+    },
+    {
+      "question": "The feeding relationship between ruminants and the bacteria in their digestive tract is",
+      "options": ["saprophytic", "parasitic", "symbiotic", "heterotrophic"],
+      "answer": "C",
+      "explanation": "It is a mutualistic symbiotic relationship; bacteria break down cellulose for the ruminant, while the ruminant provides food and shelter for the bacteria."
+    },
+    {
+      "question": "A photosynthetic carnivorous plant which feeds on insects is",
+      "options": ["parasitic", "saprophytic", "herbivorous", "insectivorous"],
+      "answer": "D",
+      "explanation": "Plants like the Venus flytrap are insectivorous; they photosynthesize but trap insects to obtain nitrogen in nutrient-poor soils."
+    },
+    {
+      "question": "Xerophytes are mostly found in the",
+      "options": ["arid land", "tropical rainforest", "montane forest", "Sudan savanna"],
+      "answer": "A",
+      "explanation": "Xerophytes are plants adapted to survive in environments with very little liquid water, such as arid lands or deserts."
+    },
+    {
+      "question": "In which zone of the marine habitat does the organisms require adaptation for attachment?",
+      "options": ["Supratidal", "Subtidal", "intertidal", "abyssal zone"],
+      "answer": "C",
+      "explanation": "In the intertidal zone, organisms face strong wave action and must attach to rocks (e.g., barnacles) to avoid being washed away."
+    },
+    {
+      "question": "Energy transfer in plants and animals are in the form of",
+      "options": ["DNA", "ATP", "GTP", "RNA"],
+      "answer": "B",
+      "explanation": "ATP (Adenosine Triphosphate) is the universal energy currency of the cell."
+    },
+    {
+      "question": "The pigment carrying oxygen in the blood is",
+      "options": ["plasma", "haemoglobin", "oxyhaemoglobin", "erythrocytes"],
+      "answer": "B",
+      "explanation": "Haemoglobin is the iron-containing protein in red blood cells that binds to oxygen. Oxyhaemoglobin is the state of the protein after it has bound to oxygen."
+    },
+    {
+      "question": "Production of healthier offspring, viable seeds and formation of new varieties are good characteristics",
+      "options": ["self pollination", "cross pollination", "wind pollination", "insect pollination"],
+      "answer": "B",
+      "explanation": "Cross-pollination leads to greater genetic variation, which often results in healthier offspring and the ability to adapt to new environments."
+    },
+    {
+      "question": "One of the following is a courtship behaviour in animals",
+      "options": ["fighting", "display", "hibernation", "feeding"],
+      "answer": "B",
+      "explanation": "Display (like a peacock spreading its feathers) is a common courtship behavior used to attract a mate."
+    },
+    {
+      "question": "In blood transfusion, a patient with group AB receives",
+      "options": ["Group A, B, AB", "Group O, A, B", "Group O, B, AB", "Group O, A, B, AB"],
+      "answer": "D",
+      "explanation": "Group AB is the universal recipient because it has neither anti-A nor anti-B antibodies in the plasma."
+    },
+    {
+      "question": "A trait that is always expressed during crossing of hereditary characteristics is",
+      "options": ["recessive trait", "dominant trait", "homozygous trait", "heterozygous trait"],
+      "answer": "B",
+      "explanation": "A dominant trait is expressed in the phenotype even if only one copy of the allele is present (heterozygous)."
+    },
+    {
+      "question": "Blood group AB is considered as universal recipient because they can receive blood from groups",
+      "options": ["A and O", "B and O", "AB and O", "A, B, AB and O"],
+      "answer": "D",
+      "explanation": "Since AB has both A and B antigens on the red cells and no antibodies in the plasma, it can safely receive any blood group."
+    },
+    {
+      "question": "An example of organism that exhibits counter-shading to escape from its predator is",
+      "options": ["grasshopper", "toad", "fish", "chameleon"],
+      "answer": "C",
+      "explanation": "Many fish have dark tops (to blend with the dark water below) and light bellies (to blend with the bright surface above), known as counter-shading."
+    },
+    {
+      "question": "A form of adaptive colouration that helps animals to remain unnoticed is",
+      "options": ["hibernation", "aestivation", "countershading", "migration"],
+      "answer": "C",
+      "explanation": "Countershading is a type of camouflage that helps an animal blend into its surroundings by neutralizing the effect of shadows."
+    },
+    {
+      "question": "The part labelled III [Diagram of an insect] is",
+      "image":"images/bio/b7.png",
+      "options": ["abdomen", "head", "maxillae", "thorax"],
+      "answer": "D",
+      "explanation": "In insect diagrams, the three main body segments are head, thorax (II/III), and abdomen."
+    },
+    {
+      "question": "Lamarck's theory of evolution is based on the idea of",
+      "options": ["the inheritance of acquired traits", "organisms' survival of the fittest", "organisms constantly struggling for existence", "plenty offspring produced by organisms"],
+      "answer": "A",
+      "explanation": "Jean-Baptiste Lamarck proposed that traits acquired during an organism's life could be passed on to its offspring."
+    },
+    {
+      "question": "How many chromosomes will be present in a gamete if the somatic cell has 8 chromosomes?",
+      "options": ["16", "6", "4", "8"],
+      "answer": "C",
+      "explanation": "Gametes are haploid ($n$), meaning they contain half the number of chromosomes found in diploid ($2n$) somatic cells. $8 / 2 = 4$."
+    },
+    {
+      "question": "What is the genotypic ratio of the offspring produced in F1 generation? [Punnett Square Diagram]",
+      "image":"images/bio/b8.png",
+      "options": ["2:1:1", "1:2:1", "2:2", "3:1"],
+      "answer": "B",
+      "explanation": "In a monohybrid cross of two heterozygotes (Rr x Rr), the genotypic ratio is 1 RR : 2 Rr : 1 rr."
+    },
+    {
+      "question": "Body temperature, thirst and hunger are regulated by",
+      "options": ["thalamus", "hypothalamus", "medulla oblongata", "spinal cord"],
+      "answer": "B",
+      "explanation": "The hypothalamus is the control center for many homeostatic functions, including temperature and hunger."
+    },
+    {
+      "question": "Cell division that involves the growth, development, repairs and replacement of worn out tissues is",
+      "options": ["biosynthesis", "mitosis", "meiosis", "synthesis"],
+      "answer": "B",
+      "explanation": "Mitosis produces genetically identical daughter cells for growth and repair."
+    },
+    {
+      "question": "The flower of plants belongs to part labelled",
+      "image":"images/bio/b9.png",
+      "options": ["I", "II", "III", "IV"],
+      "answer": "A",
+      "explanation": "Usually, the reproductive parts (flowers) are at the top (Label I) in general plant anatomy diagrams."
+    },
+    {
+      "question": "The bacteria in the large intestine of man synthesizes",
+      "options": ["vitamins and minerals", "vitamins and glucose", "amino acids and vitamins", "amino acids and minerals"],
+      "answer": "C",
+      "explanation": "Gut bacteria are known to synthesize certain vitamins (like Vitamin K and B12) and some amino acids."
+    },
+    {
+      "question": "The main excretory product of earthworm is",
+      "options": ["ammonia", "carbon dioxide", "urea", "uric acid"],
+      "answer": "C",
+      "explanation": "Earthworms excrete nitrogenous waste primarily as urea (through nephridia)."
+    },
+    {
+      "question": "Which of the following conditions causes aestivation in animals?",
+      "options": ["Wind", "Drought", "Rain", "Cold"],
+      "answer": "B",
+      "explanation": "Aestivation is a state of animal dormancy similar to hibernation, but it occurs during hot and dry periods (drought)."
+    },
+    {
+      "question": "An instrument used for measuring the intensity of light",
+      "options": ["thermometer", "photometer", "anemometer", "hygrometer"],
+      "answer": "B",
+      "explanation": "A photometer measures light intensity. (A potometer measures transpiration; be careful not to confuse them)."
+    },
+    {
+      "question": "A common component of blood and lymph is",
+      "options": ["fats", "plasma", "red blood cell", "white blood cell"],
+      "answer": "D",
+      "explanation": "Lymph is essentially filtered blood plasma that contains white blood cells (leucocytes) but lacks red blood cells."
+    },
+    {
+      "question": "The part of the kidney where the selective reabsorption takes place is",
+      "options": ["glomerulus", "Bowman's capsule", "Henle's loop", "urethra"],
+      "answer": "C",
+      "explanation": "Selective reabsorption occurs primarily in the proximal convoluted tubule and the Loop of Henle."
+    },
+    {
+      "question": "The schlerenchyma tissues consist of",
+      "options": ["dead cell", "living cell", "tracheid cell", "meristematic cell"],
+      "answer": "A",
+      "explanation": "Sclerenchyma cells have thick, lignified walls and are usually dead at maturity to provide mechanical support."
+    },
+    {
+      "question": "The number of vertebrae in the human vertebral column is",
+      "options": ["30", "33", "38", "39"],
+      "answer": "B",
+      "explanation": "Humans typically have 33 vertebrae: 7 cervical, 12 thoracic, 5 lumbar, 5 sacral (fused), and 4 coccygeal (fused)."
+    },
+    {
+      "question": "The organisms that adopt swarming as an adaptation to overcome overcrowding are",
+      "options": ["Agama lizard", "tilapia", "rats", "termites"],
+      "answer": "D",
+      "explanation": "Social insects like termites and bees use swarming to establish new colonies when the old one becomes too crowded."
+    },
+    {
+      "question": "Loamy soil is characterized by",
+      "options": ["low humus and high porosity", "high humus and high porosity", "moderate humus and low porosity", "high humus and moderate porosity"],
+      "answer": "D",
+      "explanation": "Loam has a good balance of sand, silt, and clay, giving it moderate porosity and high humus content."
+    },
+    {
+      "question": "The cone in the retina of eye is an example of",
+      "options": ["cell", "tissue", "organ", "system"],
+      "answer": "A",
+      "explanation": "Cones and rods are specialized photoreceptor cells located in the retina."
+    },
+    {
+      "question": "The part of the flower that develops into seed is",
+      "options": ["ovule", "pedicel", "petal", "style"],
+      "answer": "A",
+      "explanation": "After fertilization, the ovule matures into the seed."
+    },
+    {
+      "question": "Which of these is a medium of transportation in plants?",
+      "options": ["cell sap", "Nucleus", "Mitochondrion", "Ribosome"],
+      "answer": "A",
+      "explanation": "Cell sap in the vacuole and xylem/phloem fluids are the mediums for transporting nutrients and water."
+    },
+    {
+      "question": "Which of the following is a viral disease?",
+      "options": ["Syphilis", "Measles", "Cholera", "Typhoid"],
+      "answer": "B",
+      "explanation": "Measles is caused by a virus. Syphilis, Cholera, and Typhoid are caused by bacteria."
+    },
+    {
+      "question": "The experiment [Leaf with black paper] is set up to determine the presence of",
+      "image":"images/bio/b10.png",
+      "options": ["chlorophyll", "starch", "oxygen", "pigment"],
+      "answer": "B",
+      "explanation": "This classic experiment (the iodine test on a partially covered leaf) is used to show that light is necessary for the production of starch."
+    },
+    {
+      "question": "The type of circulatory system found in arthropods and some molluscs is",
+      "options": ["open circulatory system", "closed circulatory system", "single circulatory system", "double circulatory system"],
+      "answer": "A",
+      "explanation": "In an open circulatory system, blood (hemolymph) is pumped into a cavity called a hemocoel, bathing the organs directly."
+    },
+    {
+      "question": "In plants, the main excretory product produced during metabolism is",
+      "options": ["oxygen", "alkaloids", "carbon(iv)oxide", "mucilage"],
+      "answer": "C",
+      "explanation": "Carbon dioxide is the primary waste product of plant respiration."
+    },
+    {
+      "question": "The part labelled I [Fetus in womb] is",
+      "image":"images/bio/b11.png",
+      "options": ["oviduct", "placenta", "amnion", "uterus"],
+      "answer": "B",
+      "explanation": "In fetal development diagrams, Label I usually refers to the placenta, which attaches the fetus to the uterine wall."
+    },
+    {
+      "question": "Comparative anatomy to study evidence for evolution depends on",
+      "options": ["four fingered", "three fingered", "two fingered", "five fingered"],
+      "answer": "D",
+      "explanation": "The pentadactyl (five-fingered) limb is the standard anatomical structure compared across vertebrates."
+    },
+    {
+      "question": "Iron is an essential nutrient in plants because it",
+      "options": ["aids in the formation of chlorophyll and proteins", "helps in cell division", "protects the plants from pest attack", "fastens fruits maturation"],
+      "answer": "A",
+      "explanation": "Iron is a catalyst for chlorophyll synthesis, even though it is not part of the chlorophyll molecule itself."
+    },
+    {
+      "question": "The endocrine gland that is called the master gland is the",
+      "options": ["thyroid gland", "pancreas", "pituitary gland", "adrenal gland"],
+      "answer": "C",
+      "explanation": "The pituitary gland is the master gland because it produces hormones that control many other endocrine glands."
+    },
+    {
+      "question": "Which of the following characteristics is possessed by both living and non-living things?",
+      "options": ["Both age and die", "Both have life", "Both have weight", "Both have no shape"],
+      "answer": "C",
+      "explanation": "Both living and non-living things are made of matter and therefore have weight/mass."
+    },
+    {
+      "question": "Infectious diseases are caused by",
+      "options": ["bacteria", "protists", "Amoeba", "protozoa"],
+      "answer": "A",
+      "explanation": "While all options can cause disease, bacteria are the most common cause of general infectious diseases in this context."
+    },
+    {
+      "question": "The cell organelle responsible for the synthesis of protein is the",
+      "options": ["centriole", "vacuole", "plastid", "ribosome"],
+      "answer": "D",
+      "explanation": "Ribosomes are the sites of protein synthesis (translation)."
+    },
+    {
+      "question": "The diagram [Plant bending to light] demonstrates",
+      "image":"images/bio/b12.png",
+      "options": ["thigmotropism", "phototropism", "geotropism", "hydrotropism"],
+      "answer": "B",
+      "explanation": "Phototropism is the growth response of a plant toward a light source."
+    },
+    {
+      "question": "Which of the following factors can lead to overcrowding?",
+      "options": ["Emigration", "Competition", "High natality", "High mortality"],
+      "answer": "C",
+      "explanation": "High natality (birth rate) increases the population size, which can lead to overcrowding."
+    },
+    {
+      "question": "The common examples of trees found in the desert are",
+      "options": ["raffia palm and coconut", "baobab and cacti", "white and red mangrove", "shea-butter and isobelina"],
+      "answer": "B",
+      "explanation": "Baobab and Cacti are well-adapted to arid, desert conditions."
+    },
+    {
+      "question": "If the F1 generation allows for self-pollination, what will be the genotypic ratio of the offspring?",
+      "options": ["1 : 2 : 1", "2 : 2", "3 : 1", "2 : 1 : 1"],
+      "answer": "A",
+      "explanation": "Self-pollinating an F1 heterozygote (Rr) results in an F2 genotypic ratio of 1 RR : 2 Rr : 1 rr."
+    },
+    {
+      "question": "The resemblance of an organism to another organism as means of enhancing it's chances of survival in its habitat is known as",
+      "options": ["counter shading", "protective colouration", "mimicry", "warning"],
+      "answer": "C",
+      "explanation": "Mimicry is when an organism evolves to look like another (often more dangerous) organism to avoid prey"
+    }
+    ]

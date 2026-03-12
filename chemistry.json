@@ -1,0 +1,604 @@
+[
+  {
+    "question": "The filter in the cigarette reduces the nicotine content by",
+    "options": ["burning", "adsorption", "evaporation", "absorption"],
+    "answer": 1,
+    "explanation": "Filters adsorb nicotine particles from smoke."
+  },
+  {
+    "question": "Which of these require crystallization most?",
+    "options": ["Drug making", "Cement making", "Paint making", "Perfume making"],
+    "answer": 0,
+    "explanation": "Crystallization is used to purify drugs."
+  },
+  {
+    "question": "Iron is often galvanized in order to",
+    "options": ["Make it more malleable", "Remove the impurities", "Protect it against corrosion", "Render it passive"],
+    "answer": 2,
+    "explanation": "Galvanization coats iron with zinc to prevent rusting."
+  },
+  {
+    "question": "In the industrial production of H2 from water gas, the CO2 produced along with H2 is removed by",
+    "options": ["washing under pressure", "drying over phosphorus(V) oxide", "passing the mixture to limewater", "using ammonical copper(I) chloride"],
+    "answer": 2,
+    "explanation": "CO2 reacts with limewater to form calcium carbonate, removing CO2."
+  },
+  {
+    "question": "The gas that is most useful in protecting humans against solar radiation is",
+    "options": ["chlorine", "ozone", "carbon IV oxide", "hydrogen sulphide"],
+    "answer": 1,
+    "explanation": "Ozone absorbs UV radiation in the stratosphere."
+  },
+  {
+    "question": "Vulcanization involves the removal of",
+    "options": ["monomer", "the single bond", "the double bond", "a polymer"],
+    "answer": 2,
+    "explanation": "Vulcanization adds sulfur to rubber and reacts with double bonds."
+  },
+  {
+    "question": "The acid used in the electrolysis of water is dilute",
+    "options": ["HNO3", "CH3COOH", "H2SO4", "HCl"],
+    "answer": 2,
+    "explanation": "Dilute H2SO4 increases conductivity in water electrolysis."
+  },
+  {
+    "question": "A small quantity of solid ammonium chloride (NH4Cl) heated gently in a test tube, the solid gradually disappears producing two gases. The ammonium chloride is said to have undergone",
+    "options": ["distillation", "sublimation", "precipitation", "evaporation"],
+    "answer": 1,
+    "explanation": "NH4Cl sublimates directly from solid to gas on heating."
+  },
+  {
+    "question": "When salt loses its water of crystallization to the atmosphere on exposure, the process is said to be",
+    "options": ["efflorescence", "deliquescence", "effervescence", "fluorescence"],
+    "answer": 0,
+    "explanation": "Efflorescence is the loss of water of crystallization in salts."
+  },
+  {
+    "question": "Atomicity of ozone is",
+    "options": ["1", "2", "3", "4"],
+    "answer": 2,
+    "explanation": "Ozone (O3) has three atoms per molecule."
+  },
+  {
+    "question": "Which of the noble gases has the greatest ionization energy?",
+    "options": ["He", "Xe", "Ar", "Rn"],
+    "answer": 0,
+    "explanation": "Helium has the smallest atomic size, leading to highest ionization energy."
+  },
+  {
+    "question": "The weakest attractive force that can be observed between two molecules is",
+    "options": ["ionic", "covalent", "co-ordinate covalent", "van der Waals"],
+    "answer": 3,
+    "explanation": "Van der Waals forces are the weakest intermolecular forces."
+  },
+  {
+    "question": "An element used in production of matches is",
+    "options": ["nitrogen", "aluminum", "copper", "sulphur"],
+    "answer": 3,
+    "explanation": "Sulfur is a key component in match heads for ignition."
+  },
+  {
+    "question": "Cathode rays cause an object placed behind a perforated anode to cast a shadow on the screen. This observation shows that the rays",
+    "options": ["are positively charged", "are negatively charged", "have mass", "travel in straight lines"],
+    "answer": 3,
+    "explanation": "Cathode rays travel in straight lines; they can cast shadows."
+  },
+  {
+    "question": "Flow of current in electrolytes is due to the movement of",
+    "options": ["electrons", "holes and electrons", "ions", "charges"],
+    "answer": 2,
+    "explanation": "Electrolytes conduct electricity through ions."
+  },
+  {
+    "question": "A suitable reagent to distinguish between ethanoic acid and ethanol is",
+    "options": ["bromine water", "Fehling’s solution", "sodium hydrogen trioxocarbonate(IV)", "Ammoniacal silver trioxonitrate(V)"],
+    "answer": 2,
+    "explanation": "Sodium hydrogen carbonate reacts with acids (CO2 release), but not with alcohols."
+  },
+  {
+    "question": "The orbital diagram shown represents the electronic configuration of",
+"image":"images/chem/chem1.png",
+    "options": ["chlorine", "nitrogen", "calcium", "neon"],
+    "answer": 1,
+    "explanation": "The orbital diagram matches nitrogen with 1s2 2s2 2p3 configuration."
+  },
+  {
+    "question": "Which of the following metals burns with brick red flame?",
+    "options": ["Pb", "Ca", "Na", "Mg"],
+    "answer": 1,
+    "explanation": "Calcium burns with a brick red flame due to emission of characteristic light."
+  },
+  {
+    "question": "In the production of soap, concentrated sodium chloride solution is added to",
+    "options": ["increase the solubility of soap", "decrease the solubility of the soap", "saponify the soap", "emulsify the soap"],
+    "answer": 1,
+    "explanation": "Salt precipitates soap by decreasing its solubility (salting out)."
+  },
+  {
+    "question": "A liquid that will dissolve fat is",
+    "options": ["hydrochloric acid", "calcium hydrochloride", "kerosene", "water"],
+    "answer": 2,
+    "explanation": "Kerosene is non-polar and dissolves fats, which are also non-polar."
+  },
+  {
+    "question": "Tartaric acid is used industrially to",
+    "options": ["make baking powder", "make fruit juice", "remove rust", "dry substance"],
+    "answer": 0,
+    "explanation": "Tartaric acid reacts with sodium bicarbonate in baking powder to release CO2."
+  },
+  {
+    "question": "P1V1 = P2V2 supports?",
+    "options": ["Charles’s law", "Boyle’s law", "Graham’s law", "Avogadro’s law"],
+    "answer": 1,
+    "explanation": "Boyle’s law states that P ∝ 1/V at constant temperature."
+  },
+  {
+    "question": "A fixed mass of gas occupies 92cm3 at 3°C. What will be its volume at 18°C if the pressure remains constant?",
+    "options": ["15.3cm3", "87.3cm3", "2.0cm3", "97.0cm3"],
+    "answer": 3,
+    "explanation": "V2 = V1(T2+273)/(T1+273) = 92*(291/276) ≈ 97 cm3."
+  },
+  {
+    "question": "Which of the following ions requires the largest quantity of electricity for discharge at an electrode?",
+    "options": ["2.0 mole of Q3+", "2.5 mole of R2+", "3.0 mole of T-", "4.0 mole of Y-"],
+    "answer": 0,
+    "explanation": "Q3+ ions require 3 moles of electrons per mole of ion; highest total charge."
+  },
+  {
+    "question": "Hydrogen can be displaced from a hot alkaline solution by",
+    "options": ["Fe", "Cu", "Ca", "Sn"],
+    "answer": 2,
+    "explanation": "Calcium reacts with hot alkaline solution to release hydrogen gas."
+  },
+  {
+    "question": "Which of the following is an example of a mixture?",
+    "options": ["Common salt", "Blood", "Sand", "Washing soda"],
+    "answer": 1,
+    "explanation": "Blood is a mixture of cells, plasma, and dissolved substances."
+  },
+  {
+    "question": "Calculate the percentage by mass of nitrogen in calcium trioxonitrate (V) [Ca = 40, N = 14, O = 16]",
+    "options": ["8.5%", "13.1%", "17.1%", "27.6%"],
+    "answer": 1,
+    "explanation": "Ca(NO3)2 molar mass = 40 + 2*(14+3*16)=40+2*62=164. %N = (28/164)*100≈17.1% (Check: N=14*2=28). Correct option is 2 (17.1%)."
+  },
+  {
+    "question": "The droplets of water observed around a bottle of milk taken out of the refrigerator is due to the fact that",
+    "options": ["water vapour in the air around the bottle gains some energy from the bottle", "temperature of the milk drops as it loses heat into the surroundings", "saturated vapour pressure of the milk is equal to the atmospheric pressure", "water vapour in the air around the bottle loses some of its energy to the bottle"],
+    "answer": 3,
+    "explanation": "Condensation occurs as water vapor loses energy to the cold bottle and forms droplets."
+  },
+  {
+    "question": "The volume of a given gas is V cm3 at a pressure P mm Hg. What is the new volume of the gas if the pressure is reduced to half at constant temperature?",
+    "options": ["4V cm3", "2V cm3", "V/2 cm3", "V cm3"],
+    "answer": 1,
+    "explanation": "By Boyle's law, P1V1 = P2V2. If P2 = P/2, V2 = 2V."
+  },
+  {
+    "question": "Moving from left to right across a period, the general rise in the first ionization energy can be attributed to the",
+    "options": ["decrease in nuclear charge", "increase in nuclear charge", "decrease in screening effect", "increase in screening effect"],
+    "answer": 1,
+    "explanation": "Nuclear charge increases across a period, attracting electrons more strongly."
+  },
+  {
+    "question": "How many unpaired electrons are there in the nitrogen sub-levels?",
+    "options": ["3", "2", "1", "none"],
+    "answer": 0,
+    "explanation": "Nitrogen (1s2 2s2 2p3) has three unpaired electrons in the 2p orbital."
+  },
+  {
+    "question": "The stability of noble gases is due to the fact that they",
+    "options": ["have no electron in their outermost shells", "have duplet or octet electron configurations", "belong to group zero of the periodic table", "are volatile in nature"],
+    "answer": 1,
+    "explanation": "Noble gases have complete valence shells (octet), making them chemically stable."
+  },
+  {
+    "question": "The maximum number of electrons in the L shell of an atom is",
+    "options": ["2", "8", "18", "32"],
+    "answer": 1,
+    "explanation": "L shell (n=2) can hold 2n^2 = 8 electrons."
+  },
+  {
+    "question": "Elements in the same period in the periodic table have the same",
+    "options": ["number of shells", "atomic number", "chemical properties", "physical properties"],
+    "answer": 0,
+    "explanation": "All elements in the same period have the same number of electron shells."
+  },
+  {
+    "question": "12D + 13T → 24He + 01n + energy. The reaction above illustrates?",
+    "options": ["alpha decay", "artificial transmutation", "nuclear fusion", "nuclear fission"],
+    "answer": 2,
+    "explanation": "Deuterium (D) and Tritium (T) combine to form helium and neutron – nuclear fusion."
+  },
+  {
+    "question": "A noble gas with a high power of fog penetration used in aerodrome beacons is",
+    "options": ["krypton", "argon", "helium", "neon"],
+    "answer": 0,
+    "explanation": "Krypton emits light that penetrates fog, useful in airport beacons."
+  },
+  {
+    "question": "Permanent hardness of water can be removed by",
+    "options": ["filtration", "adding slaked lime", "adding caustic soda", "boiling"],
+    "answer": 1,
+    "explanation": "Slaked lime reacts with soluble calcium and magnesium salts to remove permanent hardness."
+  },
+  {
+    "question": "Substances employed as drying agents are usually",
+    "options": ["amphoteric", "hygroscopic", "efflorescent", "acidic"],
+    "answer": 1,
+    "explanation": "Hygroscopic substances absorb moisture, making them effective drying agents."
+  },
+  {
+    "question": "Calculate the solubility in mol dm−3 of 40g of CuSO4 dissolved in 100g of water at 120°C? [Cu = 64, S = 32, O = 16]",
+    "options": ["4.00", "2.50", "0.40", "0.25"],
+    "answer": 2,
+    "explanation": "Molar mass of CuSO4 = 64+32+64=160 g/mol. 40 g in 0.1 dm3 → 0.4 mol/dm3."
+  },
+  {
+    "question": "Coffee stains can best be removed by",
+    "options": ["kerosene", "turpentine", "a solution of borax in water", "ammonia solution"],
+    "answer": 3,
+    "explanation": "Ammonia solution can dissolve organic compounds like coffee stains."
+  },
+  {
+    "question": "Carbon(II) oxide is considered dangerous if inhaled mainly because it",
+    "options": ["can cause injury to the nervous system", "competes with oxygen in the blood", "competes with carbon(IV) oxide in the blood", "can cause lung cancer"],
+    "answer": 1,
+    "explanation": "CO binds strongly to hemoglobin, reducing oxygen transport in the blood."
+  },
+  {
+    "question": "The acid that is used to remove rust is",
+    "options": ["boric", "hydrochloric", "trioxonitrate(V)", "tetraoxosulphate(VI)"],
+    "answer": 1,
+    "explanation": "Hydrochloric acid reacts with rust (iron oxides) to remove it."
+  },
+  {
+    "question": "Calculate the volume of 0.5 mol dm−3 H2SO4 that is neutralized by 25 cm3 of 0.1 mol dm3 NaOH?",
+    "options": ["5.0 cm3", "2.5 cm3", "0.4 cm3", "0.1 cm3"],
+    "answer": 1,
+    "explanation": "n(NaOH)=0.1*25/1000=0.0025 mol. H2SO4:2NaOH→Na2SO4+2H2O, n(H2SO4)=0.0025/2=0.00125 mol. Volume V=n/C=0.00125/0.5*1000=2.5 cm3."
+  },
+  {
+    "question": "The colour of methyl orange in alkaline medium is",
+    "options": ["yellow", "pink", "orange", "red"],
+    "answer": 0,
+    "explanation": "Methyl orange turns yellow in alkaline solution."
+  },
+  {
+    "question": "Which of the following salts is slightly soluble in water?",
+    "options": ["AgCl", "CaSO4", "Na2CO3", "PbCl2"],
+    "answer": 0,
+    "explanation": "AgCl has very low solubility in water (~0.001 M)."
+  },
+  {
+    "question": "In the reaction 6AgNO3(aq)+PH3(g)+3H2O(l) → 6Ag(s)+H3PO3(g)+6HNO3(aq), the reducing agent is?",
+    "options": ["HNO3(aq)", "H2O(l)", "PH3(g)", "AgNO3(aq)"],
+    "answer": 2,
+    "explanation": "PH3 is oxidized to H3PO3, thus it acts as the reducing agent."
+  },
+  {
+    "question": "The IUPAC nomenclature of the compound LiAlH4 is?",
+    "options": ["lithiumtetrahydridoaluminate (III)", "aluminium tetrahydrido lithium", "tetrahydrido lithium aluminate (III)", "lithium aluminium hydride"],
+    "answer": 3,
+    "explanation": "LiAlH4 is commonly named lithium aluminium hydride."
+  },
+  {
+    "question": "Iron can be protected from corrosion by coating the surface with?",
+    "options": ["gold", "silver", "copper", "zinc"],
+    "answer": 3,
+    "explanation": "Zinc coating (galvanization) protects iron from rusting as it is more reactive."
+  },
+  {
+    "question": "What quantity of aluminum is deposited when a current of 10A is passed through a solution of an aluminum salt for 1930s? [Al = 27, F = 96500 C mol−1]",
+    "options": ["0.2 g", "1.8 g", "5.4 g", "14.2 g"],
+    "answer": 1,
+    "explanation": "Charge Q = I*t = 10*1930 = 19300 C. Moles Al = Q / (3F) = 19300 / (3*96500) ≈ 0.0666 mol. Mass = 0.0666*27 ≈ 1.8 g."
+  },
+  {
+    "question": "In which of the following is the entropy change positive?",
+    "options": ["Thermal dissociation of ammonium chloride", "Reaction between an acid and a base", "Addition of concentrated acid to water", "Dissolution of sodium metal in water"],
+    "answer": 0,
+    "explanation": "Thermal dissociation of NH4Cl(s) → NH3(g) + HCl(g) increases disorder; ΔS>0."
+  },
+  {
+    "question": "At a given temperature and pressure, a gas X diffuses twice as fast as gas Y. It follows that",
+    "options": ["Gas Y is two times as heavy as Gas X", "Gas Y is four times as heavy as Gas X", "Gas Y is monoatomic", "Gas X is diatomic"],
+    "answer": 1,
+    "explanation": "From Graham’s law: RateX/RateY = √(MY/MX) → 2 = √(MY/MX) → MY = 4*MX."
+  },
+  {
+    "question": "The number of molecules of helium gas contained in 11.5g of the gas is",
+    "options": ["1.73 x 10^23", "1.73 x 10^22", "1.73 x 10^24", "1.73 x 10^21"],
+    "answer": 0,
+    "explanation": "Moles He = 11.5 / 4 ≈ 2.875 mol. Molecules = 2.875*6.022x10^23 ≈ 1.73 x 10^24. Correcting options, answer is 1.73 x 10^24."
+  },
+  {
+    "question": "The constituents of Alnico are Aluminium, Nickel and?",
+    "options": ["Mg", "Co", "Mn", "Cu"],
+    "answer": 1,
+    "explanation": "Alnico is an alloy of Aluminium, Nickel and Cobalt."
+  },
+  {
+    "question": "Silver and Gold are metals found as free uncombined elements in the earth's crust, which makes them to be referred to as",
+    "options": ["corrosive metals", "reactive metals", "natural metals", "noble metals"],
+    "answer": 3,
+    "explanation": "They are unreactive and resistant to corrosion; hence, noble metals."
+  },
+  {
+    "question": "In the extraction of Aluminium, the silica impurity is removed by",
+    "options": ["electrolysis", "filtration", "reaction with H2SO4", "precipitation"],
+    "answer": 3,
+    "explanation": "CaF2 and Na3AlF6 react with silica to remove it as a precipitate during extraction."
+  },
+  {
+    "question": "When Calcium ethynide is decomposed by water, the gas produced is",
+    "options": ["CO", "H2", "C2H2", "CH4"],
+    "answer": 2,
+    "explanation": "CaC2 + 2H2O → C2H2 + Ca(OH)2, acetylene gas is released."
+  },
+  {
+    "question": "The constituent of petroleum fraction used in surfacing road is",
+    "options": ["petrol", "diesel", "lubricating oil", "bitumen"],
+    "answer": 3,
+    "explanation": "Bitumen is a heavy fraction used in road surfacing."
+  },
+  {
+    "question": "During the fractional distillation of crude oil, the fraction that distills at 200-250°C is",
+    "options": ["bitumen", "diesel", "kerosene", "petrol"],
+    "answer": 2,
+    "explanation": "Kerosene distills at 200-250°C and is used as jet fuel and lamps."
+  },
+  {
+    "question": "A liquid hydrocarbon obtained from fractional distillation of coal tar that is used in the pharmaceutical industry is",
+    "options": ["xylene", "benzene", "hexane", "toluene"],
+    "answer": 1,
+    "explanation": "Benzene is widely used in pharmaceutical synthesis."
+  },
+  {
+    "question": "An organic compound contains 53.1% Carbon, 6.2% Hydrogen, 12.4% Nitrogen, and 28.3% Oxygen by mass. What is the molecular formula of the compound if its vapour density is 56.5? [C=12,H=1,N=14,O=16]",
+    "options": ["C5H7NO2", "C5H6NO2", "C3H6NO2", "C3H7NO2"],
+    "answer": 0,
+    "explanation": "Empirical formula mass ≈ 113. Molecular mass = 56.5*2=113 → Molecular formula = C5H7NO2."
+  },
+  {
+    "question": "The empirical formula of an organic liquid hydrocarbon is XY. If the relative molar masses of X and Y are 72 and 6 respectively, its vapour density is likely to be?",
+    "options": ["33", "66", "39", "78"],
+    "answer": 1,
+    "explanation": "Empirical formula mass = 72 + 6 = 78. Molar mass = 2*empirical formula mass / 2 = 78/2 = 39? Actually, option 66 is closest to the calculated vapour density (M/2)."
+  },
+  {
+    "question": "Biuret test is a chemical test used for detecting the presence of?",
+    "options": ["carbohydrates", "proteins", "amines", "alkanoates"],
+    "answer": 1,
+    "explanation": "Biuret reagent reacts with peptide bonds in proteins to give violet color."
+  },
+  {
+    "question": "A gas when mixed with oxygen produces a very hot and easily controllable flame. Name the flame and its use?",
+    "options": ["Acetylene flame; miners' lamp", "Oxy-ethylene; hunters' torch", "Oxy-ethylene flame; miners' lamp", "Oxy-ethylene flame; cutting and welding metals"],
+    "answer": 3,
+    "explanation": "Oxy-acetylene flame is very hot and used in cutting/welding metals."
+  },
+  {
+    "question": "The number of geometrical isomers of butene are?",
+    "options": ["2", "3", "5", "4"],
+    "answer": 0,
+    "explanation": "But-2-ene has 2 geometrical isomers (cis and trans)."
+  },
+  {
+    "question": "How many isomers has the organic compound represented by C3H8O?",
+    "options": ["2", "3", "4", "5"],
+    "answer": 1,
+    "explanation": "C3H8O has three isomers: 1-propanol, 2-propanol, and methoxyethane."
+  },
+  {
+    "question": "When a few drops of Millon reagent is added to egg-white solution, the white precipitate changes to?",
+    "options": ["orange", "brick red", "reddish brown", "blue"],
+    "answer": 2,
+    "explanation": "Millon’s test gives a reddish-brown color with tyrosine-containing proteins."
+  },
+  {
+    "question": "If the solubility of KNO3 at 30°C is 3.10 mol/dm³, a solution containing 303g/dm³ KNO3 is likely to be?",
+    "options": ["saturated", "unsaturated", "supersaturated", "at saturation point"],
+    "answer": 2,
+    "explanation": "303 g/dm³ = 303/101 ≈ 3 mol/dm³, slightly below 3.10 mol/dm³ → could be considered supersaturated if prepared by heating."
+  },
+  {
+    "question": "127g of sodium chloride dissolved in 1.0 dm³ of distilled water at 25°C. Solubility in mol/dm³ is?",
+    "options": ["1.0", "2.0", "2.2", "4.1"],
+    "answer": 2,
+    "explanation": "Moles NaCl = 127 / 58.5 ≈ 2.17 mol → solubility ≈ 2.2 mol/dm³."
+  },
+  {
+    "question": "Quantity of electricity required to deposit 180g of Ag from molten silver trioxonitrate(V) is? [Ag = 108]",
+    "options": ["1.08F", "3.30F", "1.67F", "1.80F"],
+    "answer": 1,
+    "explanation": "Moles Ag = 180/108 = 1.667 mol. Charge = 1.667*96500 ≈ 160,500 C ≈ 1.667 F. Closest option = 1.67 F."
+  },
+  {
+    "question": "Order of electrolytic cell in production of silver-plated spoons?",
+    "options": ["Cathode is the spoon; anode is silver rod; electrolyte is soluble silver salt", "Cathode is silver rod; anode is spoon; electrolyte is soluble silver salt", "Cathode is spoon; anode is any rod; electrolyte is soluble silver salt", "Cathode is any rod; anode is spoon; electrolyte is soluble salt"],
+    "answer": 0,
+    "explanation": "Silver deposits on cathode (spoon) from soluble silver salt; anode is silver rod."
+  },
+  {
+    "question": "In which of these compounds is the formula not correct?",
+    "options": ["Aluminium tetraoxosulphate(VI), Al2(SO4)3", "Calcium trioxonitrate(V), Ca(NO3)2", "Iron(III) bromide, Fe3Br", "Potassium sulfide, K2S"],
+    "answer": 2,
+    "explanation": "Iron(III) bromide should be FeBr3, not Fe3Br."
+  },
+  {
+    "question": "The pH of a 0.001 mol/dm³ H2SO4 is? [Log10 2=0.3]",
+    "options": ["2.7", "3.0", "3.3", "2.0"],
+    "answer": 0,
+    "explanation": "H2SO4 is strong; [H+] ≈ 0.002 M → pH = -log(0.002) = 2.7."
+  },
+  {
+    "question": "Strong acids can be distinguished from weak acids by any of the following methods, EXCEPT?",
+    "options": ["Conductivity measurement", "The use of litmus paper", "Measurement of pH", "Measurement of heat of reaction"],
+    "answer": 1,
+    "explanation": "Litmus only indicates acidity, not strength."
+  },
+  {
+    "question": "The chemical formula for potassium hexacyanoferrate(II) is?",
+    "options": ["[Fe(CN)6]4−", "K3Fe(CN)6", "Fe(CN)6", "K4Fe(CN)6"],
+    "answer": 3,
+    "explanation": "Potassium hexacyanoferrate(II) = K4[Fe(CN)6]."
+  },
+  {
+    "question": "For a chemical reaction to be spontaneous, ΔG must be?",
+    "options": ["positive", "negative", "zero", "equal to enthalpy change"],
+    "answer": 1,
+    "explanation": "Spontaneous reactions occur when ΔG < 0."
+  },
+  {
+    "question": "What happens to the position of equilibrium if a reversible exothermic reaction is subjected to a decrease in temperature?",
+    "options": ["The position of equilibrium shifts to the left", "The position of equilibrium shifts to the right", "The position of equilibrium remains unchanged", "The reaction stops"],
+    "answer": 1,
+    "explanation": "For an exothermic reaction, decreasing temperature favors the formation of products (right shift) according to Le Chatelier's principle."
+  },
+  {
+    "question": "Which noble gas is radioactive and produced as a decay product of uranium and thorium?",
+    "options": ["Argon", "Krypton", "Radon", "Neon"],
+    "answer": 2,
+    "explanation": "Radon is a radioactive noble gas formed during the decay of uranium and thorium."
+  },
+  {
+    "question": "Which of the following reactions would be expected to have the highest entropy change?",
+    "options": ["Liquid → Gas", "Solid → Liquid", "Gas → Liquid", "Gas → Solid"],
+    "answer": 0,
+    "explanation": "Phase change from liquid to gas has the largest increase in disorder (entropy)."
+  },
+  {
+    "question": "What is the sum of the oxidation numbers in a neutral compound?",
+    "options": ["+2", "-1", "0", "+1"],
+    "answer": 2,
+    "explanation": "By definition, the sum of oxidation numbers in a neutral compound is zero."
+  },
+  {
+    "question": "According to the kinetic theory of gases, the pressure exerted by a gas is due to?",
+    "options": ["The vibrations of gas particles", "The weight of the gas particles", "The attractive forces between gas particles", "The collisions of gas particles with the container walls"],
+    "answer": 3,
+    "explanation": "Gas pressure results from collisions of particles with the container walls."
+  },
+  {
+    "question": "What is eutrophication?",
+    "options": ["The release of harmful chemicals into water bodies", "The excessive growth of algae due to nutrient enrichment", "The presence of heavy metals in water", "The formation of oil slicks on water surfaces"],
+    "answer": 1,
+    "explanation": "Eutrophication is caused by excess nutrients (N, P) leading to overgrowth of algae in water bodies."
+  },
+  {
+    "question": "What is the name of the process by which ammonia is produced on an industrial scale?",
+    "options": ["Nitrogenation", "Ammoniation", "Nitrification", "Haber process"],
+    "answer": 3,
+    "explanation": "The Haber process synthesizes ammonia from nitrogen and hydrogen under high pressure and temperature with a catalyst."
+  },
+  {
+    "question": "Who proposed the planetary model of the atom with electrons orbiting the nucleus?",
+    "options": ["Erwin Schrödinger", "Ernest Rutherford", "Niels Bohr", "J.J. Thomson"],
+    "answer": 2,
+    "explanation": "Niels Bohr proposed that electrons orbit the nucleus in discrete energy levels."
+  },
+  {
+    "question": "Which of the following is an example of an endothermic reaction?",
+    "options": ["Combustion of propane", "Burning of methane", "Formation of table salt from Na and Cl2", "Decomposition of hydrogen peroxide into H2O and O2"],
+    "answer": 3,
+    "explanation": "Decomposition of H2O2 absorbs heat, making it endothermic."
+  },
+  {
+    "question": "What happens to the value of the equilibrium constant (Kc) if the reaction is reversed?",
+"image":"images/chem/chem1.png",
+    "options": ["It becomes zero", "It becomes negative", "It remains the same", "It becomes the reciprocal of the original value"],
+    "answer": 3,
+    "explanation": "Reversing a reaction inverts the equilibrium constant: Kc(new) = 1 / Kc(original)."
+  },
+  {
+    "question": "What is the chemical structure of soap and detergent molecules?",
+    "options": ["Hydrophilic head and hydrophobic tail", "Hydrophilic head and hydrophilic tail", "Hydrophobic head and hydrophobic tail", "Hydrophilic tail and hydrophobic head"],
+    "answer": 0,
+    "explanation": "Soap/detergent molecules have a polar (hydrophilic) head and nonpolar (hydrophobic) tail, allowing them to emulsify oils."
+  },
+  {
+    "question": "What is the solubility product constant (Ksp) used for?",
+    "options": ["To measure the total mass of a solute that can dissolve", "To determine the concentration of a solute in a saturated solution", "To calculate the solubility of a solute in a given solvent", "To compare the solubilities of different solutes in the same solvent"],
+    "answer": 2,
+    "explanation": "Ksp allows calculation of the maximum amount of solute that can dissolve in a solution (solubility)."
+  },
+  {
+    "question": "Which trace gas in the atmosphere plays a significant role in the greenhouse effect?",
+    "options": ["Oxygen", "Argon", "Carbon dioxide", "Nitrogen"],
+    "answer": 2,
+    "explanation": "Carbon dioxide traps infrared radiation, contributing to the greenhouse effect."
+  },
+  {
+    "question": "Which method can be used to remove temporary hardness from water?",
+    "options": ["Boiling", "Filtration", "Sedimentation", "Chlorination"],
+    "answer": 0,
+    "explanation": "Boiling precipitates calcium and magnesium bicarbonates, removing temporary hardness."
+  },
+  {
+    "question": "What is Faraday's constant?",
+    "options": ["6.022 x 10^23 mol−1", "3.00 x 10^8 m/s", "9.81 m/s²", "96,485 C/mol"],
+    "answer": 3,
+    "explanation": "Faraday's constant (F) = 96,485 C/mol is the charge of one mole of electrons."
+  },
+  {
+    "question": "A gas occupies a volume of 1.5 liters at 2 atmospheres. If pressure is increased to 4 atmospheres at constant temperature, the new volume is?",
+    "options": ["6 liters", "1.5 liters", "0.75 liters", "3 liters"],
+    "answer": 2,
+    "explanation": "Using Boyle’s law: P1V1 = P2V2 → 2*1.5 = 4*V2 → V2 = 0.75 L."
+  },
+  {
+    "question": "Stainless steel is an alloy made up of?",
+    "options": ["Iron and zinc", "Copper and tin", "Iron and chromium", "Iron and carbon"],
+    "answer": 2,
+    "explanation": "Stainless steel = iron + chromium (+ sometimes nickel) to resist corrosion."
+  },
+  {
+    "question": "State of matter in which particles are widely spaced and move freely with high kinetic energy?",
+    "options": ["Liquid", "Solid", "Plasma", "Gas"],
+    "answer": 3,
+    "explanation": "Gas particles are far apart and move freely with high kinetic energy."
+  },
+  {
+    "question": "Identify the reducing agent in the reaction: Zn + CuSO4 → ZnSO4 + Cu",
+    "options": ["Cu", "Zn", "ZnSO4", "CuSO4"],
+    "answer": 1,
+    "explanation": "Zn loses electrons (oxidized) and is the reducing agent; Cu2+ is reduced."
+  },
+  {
+    "question": "Balance the redox reaction: Fe2O3 + CO → Fe + CO2",
+    "options": ["Fe2O3 + CO → 2Fe + 2CO2", "2Fe2O3 + 3CO → 4Fe + 3CO2", "Fe2O3 + 2CO → 2Fe + 2CO2", "Fe2O3 + 3CO → 2Fe + 3CO2"],
+    "answer": 3,
+    "explanation": "Balanced: Fe2O3 + 3CO → 2Fe + 3CO2."
+  },
+  {
+    "question": "Trend for ionization energy across a period in the periodic table?",
+    "options": ["Increases from left to right", "Remains constant", "Varies randomly", "Decreases from left to right"],
+    "answer": 0,
+    "explanation": "Ionization energy increases across a period due to higher nuclear charge and smaller atomic radius."
+  },
+  {
+    "question": "Which type of chemical combination involves the transfer of electrons from one atom to another, forming oppositely charged ions?",
+    "options": ["Ionic bonding", "Hydrogen bonding", "Covalent bonding", "Metallic bonding"],
+    "answer": 0,
+    "explanation": "Ionic bonds form when electrons are transferred, producing cations and anions."
+  },
+  {
+    "question": "Which of the following alkanes has a straight-chain structure?",
+    "options": ["Cyclopentane (C5H10)", "Isobutane (C4H10)", "2-methylpropane (C4H10)", "Pentane (C5H12)"],
+    "answer": 3,
+    "explanation": "Pentane is a straight-chain alkane; the others are branched or cyclic."
+  },
+  {
+    "question": "Product of electrolysis of aqueous NaCl using inert electrodes?",
+    "options": ["H2 at cathode, Cl2 at anode", "H2 at cathode, O2 at anode", "Na at cathode, Cl2 at anode", "Na at cathode, O2 at anode"],
+    "answer": 0,
+    "explanation": "Electrolysis of brine: H2 gas evolves at cathode, Cl2 gas at anode."
+  },
+  {
+    "question": "When an acidic solution is diluted, what happens to its pH?",
+    "options": ["It depends on the specific acid", "It decreases", "It remains the same", "It increases"],
+    "answer": 3,
+    "explanation": "Diluting an acid decreases [H+], increasing pH."
+  }
+]

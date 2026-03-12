@@ -1,0 +1,20 @@
+[
+{
+    "question": "Largest continent?",
+    "options": ["Africa", "Europe", "Asia", "Australia"],
+    "answer": 2,
+    "explanation": "Asia is the largest continent."
+},
+{
+    "question": "Capital of Nigeria?",
+    "options": ["Lagos", "Kano", "Abuja", "Ibadan"],
+    "answer": 2,
+    "explanation": "Nigeria's capital is Abuja."
+},
+{
+    "question": "River Nile is in?",
+    "options": ["Africa", "Asia", "Europe", "America"],
+    "answer": 0,
+    "explanation": "River Nile is in Africa."
+}
+]

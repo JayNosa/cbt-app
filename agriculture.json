@@ -1,0 +1,20 @@
+[
+{
+    "question": "Tool used for digging soil?",
+    "options": ["Cutlass", "Hoe", "Plough", "Rake"],
+    "answer": 1,
+    "explanation": "Hoe is used for digging soil."
+},
+{
+    "question": "Nitrogen helps plant in?",
+    "options": ["Root growth", "Leaf growth", "Flowering", "Fruit ripening"],
+    "answer": 1,
+    "explanation": "Nitrogen promotes leafy growth."
+},
+{
+    "question": "Animal rearing is called?",
+    "options": ["Horticulture", "Apiculture", "Livestock farming", "Irrigation"],
+    "answer": 2,
+    "explanation": "Animal rearing is livestock farming."
+}
+]
